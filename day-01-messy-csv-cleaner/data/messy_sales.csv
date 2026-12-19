@@ -1,0 +1,11 @@
+Order ID , Customer Name,order date,City,Product,Qty,Unit Price,Email
+1001,  rahim uddin ,2026-11-02,Chattogram,Notebook,3,"৳120",RAHIM@example.com
+1002,Karim Ahmed,02/11/2026,dhaka ,Pen,10,15,karim@example.com
+1003,nusrat jahan,Nov 3 2026,Chittagong,Notebook,,120,nusrat@example
+1001,  rahim uddin ,2026-11-02,Chattogram,Notebook,3,"৳120",RAHIM@example.com
+1004,Tanvir Hasan,2026/11/04,Sylhet,Marker,2,"1,050",tanvir@example.com
+1005,,2026-11-05,Dhaka,Pen,5,15,
+1006,Sadia Islam,05-11-2026,CTG,Stapler,1,n/a,sadia@example.com
+1007,MIM AKTER,2026-11-06,dhaka,Notebook,-4,120,mim@example.com
+,,,,,,,
+1008,Farhan Kabir,not a date,Khulna,Pen,7,15,farhan@example.com
