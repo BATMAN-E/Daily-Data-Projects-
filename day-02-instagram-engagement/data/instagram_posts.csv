@@ -1,0 +1,91 @@
+post_id,posted_at,post_type,topic,reach,likes,comments,saves,shares
+P001,2026-09-01 16:00:00,Image,Marketing,840,57,2,16,8
+P002,2026-09-03 19:00:00,Reel,Data cleaning,2237,172,15,40,15
+P003,2026-09-04 08:00:00,Reel,Excel tips,1133,82,7,19,7
+P004,2026-09-05 21:00:00,Image,Marketing,862,50,2,9,7
+P005,2026-09-06 13:00:00,Carousel,Marketing,877,48,5,22,3
+P006,2026-09-07 13:00:00,Reel,Marketing,1677,122,12,22,17
+P007,2026-09-07 21:00:00,Image,Marketing,981,66,3,11,3
+P008,2026-09-08 19:00:00,Carousel,Marketing,1195,69,7,29,4
+P009,2026-09-09 16:00:00,Carousel,Marketing,619,43,4,21,4
+P010,2026-09-10 10:00:00,Reel,Data cleaning,1714,96,15,21,6
+P011,2026-09-11 21:00:00,Reel,Data cleaning,2159,134,17,35,14
+P012,2026-09-12 19:00:00,Reel,Excel tips,1713,118,9,19,12
+P013,2026-09-14 13:00:00,Reel,Behind the scenes,1652,91,7,26,10
+P014,2026-09-14 08:00:00,Reel,Behind the scenes,1567,106,6,30,15
+P015,2026-09-15 19:00:00,Carousel,Marketing,1228,53,11,39,5
+P016,2026-09-17 10:00:00,Carousel,Excel tips,671,47,5,21,5
+P017,2026-09-18 08:00:00,Carousel,Marketing,764,43,1,25,4
+P018,2026-09-18 08:00:00,Reel,Data cleaning,1235,95,8,16,10
+P019,2026-09-20 08:00:00,Reel,Data cleaning,1115,79,2,16,8
+P020,2026-09-21 21:00:00,Carousel,Data cleaning,1363,72,8,43,4
+P021,2026-09-22 08:00:00,Image,Power BI,694,43,1,11,3
+P022,2026-09-23 16:00:00,Carousel,Marketing,1206,92,4,27,9
+P023,2026-09-24 10:00:00,Carousel,Behind the scenes,1174,61,11,33,8
+P024,2026-09-24 10:00:00,Image,Excel tips,647,37,6,12,6
+P025,2026-09-26 10:00:00,Image,Behind the scenes,765,40,6,12,4
+P026,2026-09-26 08:00:00,Carousel,Power BI,720,35,2,29,3
+P027,2026-09-28 13:00:00,Reel,Data cleaning,1085,56,8,21,8
+P028,2026-09-28 08:00:00,Reel,Power BI,1468,98,4,22,13
+P029,2026-09-29 13:00:00,Carousel,Data cleaning,916,62,7,22,3
+P030,2026-10-01 21:00:00,Carousel,Power BI,1573,104,15,44,17
+P031,2026-10-02 16:00:00,Reel,Excel tips,1496,66,4,21,17
+P032,2026-10-03 16:00:00,Image,Behind the scenes,485,34,1,5,5
+P033,2026-10-03 13:00:00,Image,Excel tips,693,44,6,11,4
+P034,2026-10-04 13:00:00,Carousel,Marketing,603,35,2,16,5
+P035,2026-10-05 21:00:00,Image,Behind the scenes,692,44,2,12,4
+P036,2026-10-07 08:00:00,Image,Excel tips,659,30,1,6,2
+P037,2026-10-07 19:00:00,Reel,Marketing,2068,139,10,27,15
+P038,2026-10-09 21:00:00,Image,Excel tips,915,45,6,12,3
+P039,2026-10-10 21:00:00,Carousel,Behind the scenes,968,70,2,40,3
+P040,2026-10-10 21:00:00,Image,Behind the scenes,837,59,5,14,3
+P041,2026-10-12 10:00:00,Carousel,Excel tips,1313,76,6,47,7
+P042,2026-10-12 08:00:00,Carousel,Data cleaning,1370,74,6,40,8
+P043,2026-10-13 10:00:00,Carousel,Behind the scenes,1276,97,7,37,9
+P044,2026-10-14 21:00:00,Carousel,Behind the scenes,1202,78,5,45,5
+P045,2026-10-16 16:00:00,Carousel,Data cleaning,1005,64,2,38,3
+P046,2026-10-17 21:00:00,Reel,Behind the scenes,1656,105,13,29,19
+P047,2026-10-18 19:00:00,Reel,Data cleaning,1592,102,5,24,12
+P048,2026-10-19 13:00:00,Carousel,Marketing,1081,64,7,45,4
+P049,2026-10-19 19:00:00,Reel,Marketing,2025,114,16,33,12
+P050,2026-10-21 21:00:00,Image,Power BI,756,39,2,8,8
+P051,2026-10-21 19:00:00,Carousel,Excel tips,1710,106,16,66,12
+P052,2026-10-22 13:00:00,Image,Marketing,854,38,7,13,3
+P053,2026-10-24 08:00:00,Carousel,Power BI,1013,58,8,28,7
+P054,2026-10-25 13:00:00,Reel,Behind the scenes,1528,67,15,28,8
+P055,2026-10-25 08:00:00,Image,Data cleaning,742,32,6,7,3
+P056,2026-10-27 08:00:00,Image,Excel tips,657,43,1,6,2
+P057,2026-10-28 21:00:00,Carousel,Excel tips,863,63,2,34,9
+P058,2026-10-29 19:00:00,Carousel,Behind the scenes,1267,57,7,48,10
+P059,2026-10-29 13:00:00,Image,Marketing,483,23,2,8,5
+P060,2026-10-30 16:00:00,Reel,Marketing,1591,119,12,18,6
+P061,2026-11-01 13:00:00,Reel,Power BI,1230,87,8,19,5
+P062,2026-11-01 21:00:00,Reel,Data cleaning,2315,152,22,26,17
+P063,2026-11-02 21:00:00,Carousel,Marketing,1881,85,7,53,12
+P064,2026-11-04 16:00:00,Carousel,Data cleaning,806,39,5,23,2
+P065,2026-11-04 13:00:00,Carousel,Data cleaning,1233,77,8,46,10
+P066,2026-11-05 16:00:00,Reel,Marketing,1780,101,12,24,13
+P067,2026-11-07 16:00:00,Carousel,Data cleaning,1117,67,6,44,6
+P068,2026-11-07 21:00:00,Carousel,Excel tips,1477,108,3,41,8
+P069,2026-11-08 19:00:00,Reel,Marketing,1110,45,9,20,7
+P070,2026-11-10 08:00:00,Carousel,Excel tips,337,26,3,13,1
+P071,2026-11-11 08:00:00,Carousel,Data cleaning,924,60,1,24,7
+P072,2026-11-11 08:00:00,Reel,Behind the scenes,1961,122,17,39,8
+P073,2026-11-12 21:00:00,Carousel,Power BI,1703,119,9,55,7
+P074,2026-11-14 10:00:00,Image,Excel tips,469,24,2,7,3
+P075,2026-11-14 10:00:00,Reel,Marketing,1175,76,8,19,11
+P076,2026-11-16 08:00:00,Carousel,Data cleaning,1135,83,6,44,12
+P077,2026-11-17 13:00:00,Carousel,Data cleaning,824,60,3,27,6
+P078,2026-11-18 08:00:00,Carousel,Behind the scenes,1001,47,4,26,3
+P079,2026-11-18 19:00:00,Image,Data cleaning,975,62,2,12,9
+P080,2026-11-20 16:00:00,Image,Marketing,919,64,8,15,10
+P081,2026-11-21 13:00:00,Image,Data cleaning,834,57,4,12,7
+P082,2026-11-21 21:00:00,Image,Power BI,1314,91,6,14,4
+P083,2026-11-22 21:00:00,Image,Marketing,1105,64,10,15,11
+P084,2026-11-24 08:00:00,Carousel,Behind the scenes,1109,80,2,33,3
+P085,2026-11-25 21:00:00,Reel,Power BI,1279,90,11,22,13
+P086,2026-11-25 08:00:00,Reel,Marketing,1298,52,7,21,4
+P087,2026-11-27 19:00:00,Carousel,Behind the scenes,1676,82,14,49,17
+P088,2026-11-27 10:00:00,Carousel,Power BI,927,69,3,22,5
+P089,2026-11-29 13:00:00,Carousel,Excel tips,1441,74,7,36,11
+P090,2026-11-30 21:00:00,Carousel,Data cleaning,1334,102,7,33,8
