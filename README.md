@@ -5,5 +5,6 @@ A small, working data or marketing project every day, built with Python. Each fo
 | Day | Project | Skills |
 | --- | --- | --- |
 | 1 | [Messy CSV cleaner](day-01-messy-csv-cleaner) | pandas, data cleaning, testing |
+| 2 | [Instagram engagement analysis](day-02-instagram-engagement) | pandas, marketing analytics, matplotlib |
 
 By [Eusha Mohammad Khan](https://github.com/BATMAN-E), data analyst and digital marketer.
