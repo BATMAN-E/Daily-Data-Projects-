@@ -1,0 +1,1501 @@
+order_id,order_date,city,product,category,quantity,unit_price
+10615,2026-01-01,Dhaka,Earphones,Electronics,1,950
+10038,2026-01-01,Dhaka,Desk lamp,Electronics,1,1250
+10866,2026-01-01,Chattogram,Pen pack,Stationery,4,150
+11208,2026-01-01,Dhaka,Desk lamp,Electronics,4,1250
+10681,2026-01-02,Dhaka,Pen pack,Stationery,2,150
+10115,2026-01-02,Chattogram,Backpack,Bags,1,1800
+11097,2026-01-02,Chattogram,Pen pack,Stationery,3,150
+10924,2026-01-02,Chattogram,Pen pack,Stationery,1,150
+10007,2026-01-02,Rajshahi,Desk lamp,Electronics,2,1250
+10748,2026-01-03,Chattogram,Earphones,Electronics,4,950
+10033,2026-01-03,Chattogram,Desk lamp,Electronics,3,1250
+11136,2026-01-03,Dhaka,Notebook,Stationery,4,120
+11471,2026-01-03,Chattogram,Earphones,Electronics,3,950
+11236,2026-01-03,Sylhet,Backpack,Bags,4,1800
+10878,2026-01-03,Dhaka,Pen pack,Stationery,3,150
+11266,2026-01-04,Khulna,Pen pack,Stationery,1,150
+10907,2026-01-04,Rajshahi,Water bottle,Accessories,4,450
+10562,2026-01-04,Rajshahi,Water bottle,Accessories,4,450
+11013,2026-01-04,Chattogram,Earphones,Electronics,1,950
+11040,2026-01-04,Khulna,Notebook,Stationery,1,120
+10425,2026-01-04,Chattogram,Earphones,Electronics,3,950
+10954,2026-01-04,Chattogram,Water bottle,Accessories,4,450
+10121,2026-01-04,Dhaka,Desk lamp,Electronics,1,1250
+11345,2026-01-05,Dhaka,Water bottle,Accessories,4,450
+10197,2026-01-05,Dhaka,Pen pack,Stationery,2,150
+10965,2026-01-05,Sylhet,Notebook,Stationery,1,120
+10188,2026-01-05,Rajshahi,Pen pack,Stationery,1,150
+10597,2026-01-05,Dhaka,Notebook,Stationery,4,120
+10097,2026-01-06,Dhaka,Water bottle,Accessories,3,450
+10887,2026-01-06,Sylhet,Pen pack,Stationery,1,150
+10558,2026-01-06,Dhaka,Earphones,Electronics,4,950
+11388,2026-01-06,Chattogram,Desk lamp,Electronics,3,1250
+10099,2026-01-07,Chattogram,Notebook,Stationery,4,120
+10649,2026-01-07,Chattogram,Backpack,Bags,2,1800
+11082,2026-01-07,Sylhet,Water bottle,Accessories,4,450
+10236,2026-01-07,Sylhet,Pen pack,Stationery,3,150
+11037,2026-01-07,Khulna,Water bottle,Accessories,3,450
+10885,2026-01-07,Chattogram,Earphones,Electronics,1,950
+10187,2026-01-07,Chattogram,Desk lamp,Electronics,1,1250
+10841,2026-01-08,Chattogram,Notebook,Stationery,3,120
+10873,2026-01-08,Dhaka,Pen pack,Stationery,4,150
+10585,2026-01-08,Dhaka,Notebook,Stationery,1,120
+10792,2026-01-08,Chattogram,Water bottle,Accessories,3,450
+10340,2026-01-08,Sylhet,Earphones,Electronics,1,950
+10764,2026-01-08,Chattogram,Notebook,Stationery,2,120
+10309,2026-01-08,Rajshahi,Calculator,Electronics,3,700
+10353,2026-01-08,Chattogram,Water bottle,Accessories,4,450
+10471,2026-01-08,Dhaka,Water bottle,Accessories,2,450
+10025,2026-01-09,Rajshahi,Calculator,Electronics,1,700
+10916,2026-01-09,Chattogram,Pen pack,Stationery,1,150
+10193,2026-01-09,Khulna,Pen pack,Stationery,1,150
+10091,2026-01-09,Sylhet,Pen pack,Stationery,2,150
+10630,2026-01-09,Rajshahi,Desk lamp,Electronics,4,1250
+10867,2026-01-09,Chattogram,Notebook,Stationery,1,120
+10860,2026-01-10,Sylhet,Notebook,Stationery,3,120
+11464,2026-01-10,Dhaka,Earphones,Electronics,1,950
+10436,2026-01-10,Sylhet,Earphones,Electronics,3,950
+10692,2026-01-10,Chattogram,Backpack,Bags,4,1800
+10381,2026-01-10,Khulna,Notebook,Stationery,2,120
+10206,2026-01-10,Chattogram,Desk lamp,Electronics,4,1250
+11241,2026-01-10,Dhaka,Pen pack,Stationery,4,150
+10024,2026-01-11,Chattogram,Water bottle,Accessories,1,450
+10186,2026-01-11,Chattogram,Backpack,Bags,3,1800
+10936,2026-01-11,Rajshahi,Notebook,Stationery,4,120
+11249,2026-01-11,Rajshahi,Notebook,Stationery,4,120
+10729,2026-01-11,Dhaka,Desk lamp,Electronics,4,1250
+11244,2026-01-12,Chattogram,Pen pack,Stationery,2,150
+11254,2026-01-12,Rajshahi,Pen pack,Stationery,2,150
+10160,2026-01-12,Dhaka,Notebook,Stationery,3,120
+10210,2026-01-12,Khulna,Water bottle,Accessories,2,450
+11087,2026-01-12,Chattogram,Earphones,Electronics,1,950
+10576,2026-01-12,Rajshahi,Notebook,Stationery,2,120
+11149,2026-01-13,Dhaka,Backpack,Bags,2,1800
+10984,2026-01-13,Chattogram,Earphones,Electronics,1,950
+10757,2026-01-13,Khulna,Notebook,Stationery,3,120
+10939,2026-01-13,Dhaka,Water bottle,Accessories,2,450
+10963,2026-01-14,Chattogram,Desk lamp,Electronics,2,1250
+11212,2026-01-14,Sylhet,Pen pack,Stationery,1,150
+10513,2026-01-14,Chattogram,Water bottle,Accessories,1,450
+10053,2026-01-14,Dhaka,Pen pack,Stationery,2,150
+10345,2026-01-14,Dhaka,Earphones,Electronics,2,950
+11117,2026-01-14,Khulna,Pen pack,Stationery,2,150
+10960,2026-01-14,Chattogram,Pen pack,Stationery,3,150
+11128,2026-01-14,Chattogram,Notebook,Stationery,2,120
+11328,2026-01-14,Dhaka,Water bottle,Accessories,1,450
+10822,2026-01-15,Sylhet,Backpack,Bags,3,1800
+10664,2026-01-15,Chattogram,Earphones,Electronics,3,950
+10517,2026-01-15,Rajshahi,Pen pack,Stationery,2,150
+11307,2026-01-15,Khulna,Calculator,Electronics,2,700
+10175,2026-01-15,Khulna,Calculator,Electronics,4,700
+10283,2026-01-15,Rajshahi,Water bottle,Accessories,4,450
+11481,2026-01-16,Chattogram,Water bottle,Accessories,4,450
+10909,2026-01-16,Dhaka,Earphones,Electronics,1,950
+10147,2026-01-16,Dhaka,Water bottle,Accessories,3,450
+10532,2026-01-16,Sylhet,Notebook,Stationery,2,120
+10338,2026-01-16,Dhaka,Notebook,Stationery,2,120
+11173,2026-01-16,Dhaka,Notebook,Stationery,2,120
+10795,2026-01-16,Dhaka,Desk lamp,Electronics,3,1250
+10677,2026-01-16,Dhaka,Notebook,Stationery,4,120
+10384,2026-01-16,Dhaka,Desk lamp,Electronics,2,1250
+10989,2026-01-16,Chattogram,Water bottle,Accessories,2,450
+10423,2026-01-16,Sylhet,Pen pack,Stationery,1,150
+11349,2026-01-17,Chattogram,Calculator,Electronics,1,700
+10685,2026-01-17,Khulna,Calculator,Electronics,4,700
+10872,2026-01-17,Dhaka,Desk lamp,Electronics,2,1250
+10734,2026-01-17,Rajshahi,Notebook,Stationery,1,120
+10496,2026-01-17,Dhaka,Pen pack,Stationery,2,150
+11085,2026-01-18,Chattogram,Pen pack,Stationery,2,150
+10261,2026-01-18,Chattogram,Pen pack,Stationery,3,150
+10672,2026-01-18,Chattogram,Calculator,Electronics,1,700
+10660,2026-01-18,Rajshahi,Water bottle,Accessories,1,450
+11497,2026-01-18,Chattogram,Water bottle,Accessories,1,450
+11263,2026-01-18,Khulna,Water bottle,Accessories,3,450
+10440,2026-01-18,Sylhet,Water bottle,Accessories,1,450
+10869,2026-01-18,Dhaka,Calculator,Electronics,4,700
+10604,2026-01-18,Khulna,Backpack,Bags,1,1800
+10257,2026-01-19,Dhaka,Backpack,Bags,3,1800
+10695,2026-01-19,Chattogram,Calculator,Electronics,3,700
+10266,2026-01-19,Rajshahi,Earphones,Electronics,4,950
+10850,2026-01-19,Rajshahi,Water bottle,Accessories,4,450
+11432,2026-01-20,Khulna,Pen pack,Stationery,1,150
+10432,2026-01-20,Rajshahi,Notebook,Stationery,3,120
+10633,2026-01-20,Khulna,Backpack,Bags,4,1800
+11043,2026-01-20,Chattogram,Water bottle,Accessories,2,450
+10895,2026-01-20,Chattogram,Backpack,Bags,2,1800
+11199,2026-01-20,Sylhet,Water bottle,Accessories,3,450
+11201,2026-01-20,Khulna,Desk lamp,Electronics,2,1250
+11313,2026-01-20,Sylhet,Pen pack,Stationery,1,150
+11107,2026-01-20,Chattogram,Desk lamp,Electronics,2,1250
+11191,2026-01-21,Khulna,Notebook,Stationery,2,120
+11323,2026-01-21,Chattogram,Pen pack,Stationery,3,150
+11400,2026-01-21,Khulna,Pen pack,Stationery,4,150
+11145,2026-01-21,Chattogram,Pen pack,Stationery,3,150
+11171,2026-01-21,Rajshahi,Pen pack,Stationery,2,150
+10405,2026-01-22,Dhaka,Calculator,Electronics,1,700
+10883,2026-01-22,Chattogram,Notebook,Stationery,3,120
+10327,2026-01-22,Khulna,Desk lamp,Electronics,1,1250
+11034,2026-01-22,Chattogram,Notebook,Stationery,3,120
+11429,2026-01-22,Dhaka,Pen pack,Stationery,2,150
+10789,2026-01-22,Sylhet,Backpack,Bags,1,1800
+10047,2026-01-22,Dhaka,Pen pack,Stationery,3,150
+11242,2026-01-22,Chattogram,Pen pack,Stationery,4,150
+11220,2026-01-23,Chattogram,Earphones,Electronics,3,950
+10992,2026-01-23,Rajshahi,Backpack,Bags,4,1800
+10068,2026-01-23,Sylhet,Earphones,Electronics,3,950
+11122,2026-01-23,Rajshahi,Pen pack,Stationery,4,150
+10277,2026-01-23,Chattogram,Calculator,Electronics,3,700
+10226,2026-01-23,Khulna,Backpack,Bags,4,1800
+10935,2026-01-23,Sylhet,Water bottle,Accessories,2,450
+10900,2026-01-24,Dhaka,Earphones,Electronics,1,950
+11468,2026-01-24,Khulna,Backpack,Bags,4,1800
+10788,2026-01-24,Rajshahi,Notebook,Stationery,4,120
+11454,2026-01-24,Dhaka,Water bottle,Accessories,1,450
+10724,2026-01-24,Dhaka,Calculator,Electronics,2,700
+11484,2026-01-24,Khulna,Calculator,Electronics,4,700
+10890,2026-01-24,Dhaka,Calculator,Electronics,1,700
+10245,2026-01-24,Chattogram,Pen pack,Stationery,2,150
+11453,2026-01-25,Dhaka,Desk lamp,Electronics,4,1250
+11353,2026-01-25,Chattogram,Earphones,Electronics,2,950
+10721,2026-01-25,Dhaka,Earphones,Electronics,2,950
+10836,2026-01-25,Khulna,Water bottle,Accessories,1,450
+10213,2026-01-26,Sylhet,Earphones,Electronics,1,950
+11047,2026-01-26,Dhaka,Earphones,Electronics,3,950
+10164,2026-01-26,Khulna,Pen pack,Stationery,4,150
+11058,2026-01-27,Dhaka,Notebook,Stationery,4,120
+10744,2026-01-27,Rajshahi,Desk lamp,Electronics,3,1250
+10583,2026-01-27,Rajshahi,Water bottle,Accessories,3,450
+10329,2026-01-27,Sylhet,Pen pack,Stationery,4,150
+10180,2026-01-27,Dhaka,Water bottle,Accessories,2,450
+10372,2026-01-27,Dhaka,Desk lamp,Electronics,4,1250
+11360,2026-01-28,Chattogram,Pen pack,Stationery,2,150
+11108,2026-01-28,Chattogram,Calculator,Electronics,4,700
+10628,2026-01-28,Dhaka,Earphones,Electronics,2,950
+11100,2026-01-28,Khulna,Notebook,Stationery,4,120
+11008,2026-01-29,Dhaka,Notebook,Stationery,2,120
+10352,2026-01-29,Rajshahi,Desk lamp,Electronics,1,1250
+11252,2026-01-29,Dhaka,Notebook,Stationery,1,120
+11357,2026-01-29,Rajshahi,Notebook,Stationery,3,120
+10291,2026-01-29,Chattogram,Notebook,Stationery,3,120
+10355,2026-01-29,Chattogram,Water bottle,Accessories,4,450
+10326,2026-01-29,Chattogram,Calculator,Electronics,2,700
+11180,2026-01-29,Chattogram,Pen pack,Stationery,4,150
+10945,2026-01-29,Sylhet,Water bottle,Accessories,4,450
+10100,2026-01-29,Rajshahi,Earphones,Electronics,3,950
+10673,2026-01-29,Dhaka,Desk lamp,Electronics,4,1250
+11009,2026-01-30,Sylhet,Notebook,Stationery,3,120
+10219,2026-01-30,Chattogram,Notebook,Stationery,2,120
+11233,2026-01-30,Chattogram,Desk lamp,Electronics,1,1250
+10910,2026-01-30,Khulna,Earphones,Electronics,2,950
+11355,2026-01-30,Chattogram,Water bottle,Accessories,3,450
+11165,2026-01-30,Chattogram,Pen pack,Stationery,4,150
+10888,2026-01-30,Chattogram,Desk lamp,Electronics,2,1250
+11177,2026-01-30,Chattogram,Earphones,Electronics,3,950
+10626,2026-01-30,Khulna,Notebook,Stationery,3,120
+10786,2026-01-30,Sylhet,Pen pack,Stationery,1,150
+10759,2026-01-30,Chattogram,Notebook,Stationery,1,120
+11015,2026-01-31,Dhaka,Calculator,Electronics,1,700
+10605,2026-01-31,Khulna,Desk lamp,Electronics,3,1250
+10247,2026-01-31,Dhaka,Notebook,Stationery,4,120
+11373,2026-01-31,Chattogram,Backpack,Bags,4,1800
+10075,2026-01-31,Dhaka,Notebook,Stationery,2,120
+10265,2026-01-31,Chattogram,Notebook,Stationery,1,120
+10783,2026-01-31,Chattogram,Water bottle,Accessories,3,450
+10263,2026-01-31,Chattogram,Notebook,Stationery,1,120
+10264,2026-01-31,Rajshahi,Backpack,Bags,4,1800
+10371,2026-02-01,Dhaka,Earphones,Electronics,3,950
+10712,2026-02-01,Dhaka,Calculator,Electronics,1,700
+10553,2026-02-01,Dhaka,Notebook,Stationery,1,120
+11222,2026-02-01,Chattogram,Calculator,Electronics,1,700
+11035,2026-02-01,Dhaka,Earphones,Electronics,1,950
+10537,2026-02-01,Chattogram,Notebook,Stationery,1,120
+10118,2026-02-01,Dhaka,Backpack,Bags,2,1800
+11447,2026-02-02,Dhaka,Pen pack,Stationery,4,150
+10755,2026-02-02,Dhaka,Pen pack,Stationery,2,150
+11051,2026-02-02,Chattogram,Backpack,Bags,4,1800
+10554,2026-02-02,Chattogram,Notebook,Stationery,3,120
+10319,2026-02-02,Dhaka,Calculator,Electronics,1,700
+11295,2026-02-02,Dhaka,Notebook,Stationery,2,120
+10776,2026-02-03,Sylhet,Desk lamp,Electronics,1,1250
+10821,2026-02-03,Chattogram,Notebook,Stationery,4,120
+10550,2026-02-03,Sylhet,Notebook,Stationery,3,120
+10740,2026-02-03,Dhaka,Pen pack,Stationery,1,150
+11367,2026-02-03,Sylhet,Notebook,Stationery,3,120
+11012,2026-02-04,Chattogram,Water bottle,Accessories,2,450
+10618,2026-02-04,Khulna,Water bottle,Accessories,2,450
+10780,2026-02-05,Dhaka,Water bottle,Accessories,4,450
+10080,2026-02-05,Chattogram,Calculator,Electronics,2,700
+11461,2026-02-05,Chattogram,Notebook,Stationery,3,120
+10322,2026-02-06,Sylhet,Notebook,Stationery,2,120
+11282,2026-02-06,Sylhet,Calculator,Electronics,4,700
+11111,2026-02-06,Chattogram,Calculator,Electronics,2,700
+10056,2026-02-07,Chattogram,Notebook,Stationery,3,120
+10113,2026-02-07,Chattogram,Pen pack,Stationery,1,150
+10064,2026-02-07,Chattogram,Earphones,Electronics,3,950
+10694,2026-02-08,Sylhet,Earphones,Electronics,2,950
+10946,2026-02-08,Sylhet,Notebook,Stationery,1,120
+10848,2026-02-09,Dhaka,Water bottle,Accessories,3,450
+10040,2026-02-09,Chattogram,Notebook,Stationery,4,120
+10403,2026-02-09,Khulna,Earphones,Electronics,2,950
+11419,2026-02-09,Rajshahi,Notebook,Stationery,2,120
+10891,2026-02-09,Chattogram,Pen pack,Stationery,4,150
+10802,2026-02-10,Khulna,Notebook,Stationery,3,120
+11187,2026-02-11,Chattogram,Pen pack,Stationery,3,150
+10022,2026-02-11,Dhaka,Notebook,Stationery,2,120
+10572,2026-02-11,Dhaka,Notebook,Stationery,3,120
+11463,2026-02-11,Dhaka,Pen pack,Stationery,2,150
+10750,2026-02-12,Dhaka,Desk lamp,Electronics,1,1250
+11041,2026-02-12,Dhaka,Water bottle,Accessories,1,450
+10235,2026-02-12,Chattogram,Backpack,Bags,3,1800
+10564,2026-02-12,Chattogram,Notebook,Stationery,4,120
+10560,2026-02-13,Chattogram,Pen pack,Stationery,1,150
+10398,2026-02-13,Chattogram,Notebook,Stationery,4,120
+10754,2026-02-13,Khulna,Earphones,Electronics,2,950
+10709,2026-02-13,Rajshahi,Water bottle,Accessories,1,450
+10396,2026-02-14,Dhaka,Backpack,Bags,1,1800
+10195,2026-02-14,Dhaka,Notebook,Stationery,3,120
+11256,2026-02-16,Dhaka,Notebook,Stationery,1,120
+10735,2026-02-16,Dhaka,Pen pack,Stationery,2,150
+10663,2026-02-16,Rajshahi,Calculator,Electronics,1,700
+10971,2026-02-16,Khulna,Pen pack,Stationery,4,150
+10726,2026-02-17,Sylhet,Backpack,Bags,4,1800
+10555,2026-02-17,Khulna,Desk lamp,Electronics,3,1250
+10356,2026-02-18,Khulna,Water bottle,Accessories,2,450
+10915,2026-02-18,Chattogram,Earphones,Electronics,4,950
+10330,2026-02-18,Dhaka,Backpack,Bags,3,1800
+11068,2026-02-18,Sylhet,Water bottle,Accessories,3,450
+10998,2026-02-18,Chattogram,Pen pack,Stationery,2,150
+11268,2026-02-18,Chattogram,Calculator,Electronics,2,700
+10370,2026-02-19,Sylhet,Notebook,Stationery,1,120
+10129,2026-02-19,Rajshahi,Pen pack,Stationery,1,150
+10084,2026-02-20,Dhaka,Pen pack,Stationery,2,150
+10567,2026-02-21,Chattogram,Water bottle,Accessories,4,450
+10606,2026-02-21,Chattogram,Pen pack,Stationery,4,150
+10302,2026-02-21,Dhaka,Water bottle,Accessories,1,450
+10359,2026-02-21,Dhaka,Calculator,Electronics,1,700
+10292,2026-02-21,Khulna,Backpack,Bags,1,1800
+10174,2026-02-21,Sylhet,Calculator,Electronics,1,700
+10559,2026-02-21,Khulna,Notebook,Stationery,1,120
+10480,2026-02-21,Khulna,Calculator,Electronics,1,700
+10272,2026-02-22,Khulna,Earphones,Electronics,2,950
+11408,2026-02-22,Dhaka,Earphones,Electronics,3,950
+11235,2026-02-22,Chattogram,Pen pack,Stationery,2,150
+10835,2026-02-22,Khulna,Earphones,Electronics,4,950
+11089,2026-02-22,Dhaka,Water bottle,Accessories,2,450
+10191,2026-02-22,Sylhet,Notebook,Stationery,4,120
+11467,2026-02-23,Chattogram,Desk lamp,Electronics,3,1250
+11399,2026-02-23,Chattogram,Notebook,Stationery,3,120
+11396,2026-02-23,Sylhet,Earphones,Electronics,2,950
+11016,2026-02-23,Khulna,Notebook,Stationery,1,120
+10334,2026-02-24,Sylhet,Desk lamp,Electronics,4,1250
+10286,2026-02-24,Chattogram,Pen pack,Stationery,3,150
+10081,2026-02-24,Dhaka,Calculator,Electronics,3,700
+10034,2026-02-24,Chattogram,Backpack,Bags,3,1800
+10204,2026-02-24,Chattogram,Earphones,Electronics,2,950
+11440,2026-02-25,Chattogram,Water bottle,Accessories,1,450
+10731,2026-02-25,Chattogram,Pen pack,Stationery,2,150
+11137,2026-02-25,Sylhet,Notebook,Stationery,4,120
+10956,2026-02-25,Dhaka,Pen pack,Stationery,4,150
+10536,2026-02-26,Rajshahi,Backpack,Bags,2,1800
+10222,2026-02-26,Chattogram,Notebook,Stationery,4,120
+11452,2026-02-26,Dhaka,Notebook,Stationery,4,120
+10443,2026-02-26,Rajshahi,Earphones,Electronics,3,950
+11130,2026-02-26,Khulna,Notebook,Stationery,3,120
+11485,2026-02-26,Chattogram,Notebook,Stationery,2,120
+10445,2026-02-27,Sylhet,Calculator,Electronics,1,700
+10127,2026-02-27,Khulna,Desk lamp,Electronics,4,1250
+10500,2026-02-27,Chattogram,Notebook,Stationery,2,120
+10706,2026-02-27,Dhaka,Desk lamp,Electronics,3,1250
+10926,2026-02-27,Dhaka,Notebook,Stationery,4,120
+10509,2026-02-28,Rajshahi,Pen pack,Stationery,4,150
+11306,2026-02-28,Dhaka,Water bottle,Accessories,3,450
+11005,2026-02-28,Dhaka,Pen pack,Stationery,2,150
+10036,2026-02-28,Chattogram,Calculator,Electronics,3,700
+10854,2026-02-28,Rajshahi,Pen pack,Stationery,1,150
+10159,2026-03-01,Dhaka,Backpack,Bags,2,1800
+10852,2026-03-01,Chattogram,Earphones,Electronics,4,950
+10652,2026-03-01,Dhaka,Desk lamp,Electronics,4,1250
+11000,2026-03-01,Dhaka,Earphones,Electronics,2,950
+10876,2026-03-01,Dhaka,Notebook,Stationery,1,120
+10870,2026-03-01,Dhaka,Earphones,Electronics,3,950
+10527,2026-03-01,Chattogram,Notebook,Stationery,3,120
+11020,2026-03-01,Dhaka,Desk lamp,Electronics,2,1250
+10952,2026-03-02,Dhaka,Earphones,Electronics,2,950
+10377,2026-03-02,Dhaka,Pen pack,Stationery,1,150
+11200,2026-03-02,Dhaka,Water bottle,Accessories,3,450
+10420,2026-03-02,Chattogram,Desk lamp,Electronics,4,1250
+10161,2026-03-03,Rajshahi,Pen pack,Stationery,4,150
+10666,2026-03-03,Dhaka,Notebook,Stationery,2,120
+10070,2026-03-03,Rajshahi,Pen pack,Stationery,1,150
+10253,2026-03-03,Khulna,Calculator,Electronics,4,700
+10580,2026-03-03,Chattogram,Pen pack,Stationery,2,150
+10238,2026-03-03,Dhaka,Calculator,Electronics,3,700
+11042,2026-03-03,Dhaka,Desk lamp,Electronics,4,1250
+10621,2026-03-03,Rajshahi,Backpack,Bags,2,1800
+11427,2026-03-04,Chattogram,Water bottle,Accessories,4,450
+10021,2026-03-04,Chattogram,Notebook,Stationery,3,120
+10758,2026-03-04,Rajshahi,Water bottle,Accessories,2,450
+10336,2026-03-04,Dhaka,Notebook,Stationery,1,120
+10886,2026-03-04,Sylhet,Calculator,Electronics,2,700
+11347,2026-03-05,Dhaka,Calculator,Electronics,4,700
+10442,2026-03-05,Chattogram,Desk lamp,Electronics,4,1250
+11382,2026-03-05,Dhaka,Pen pack,Stationery,3,150
+10661,2026-03-05,Dhaka,Desk lamp,Electronics,4,1250
+10126,2026-03-06,Rajshahi,Notebook,Stationery,1,120
+10004,2026-03-06,Rajshahi,Notebook,Stationery,3,120
+10351,2026-03-06,Sylhet,Pen pack,Stationery,3,150
+11318,2026-03-06,Dhaka,Desk lamp,Electronics,2,1250
+11445,2026-03-07,Rajshahi,Backpack,Bags,2,1800
+10827,2026-03-07,Dhaka,Pen pack,Stationery,3,150
+10375,2026-03-07,Dhaka,Earphones,Electronics,3,950
+11483,2026-03-08,Dhaka,Notebook,Stationery,3,120
+11392,2026-03-08,Khulna,Earphones,Electronics,1,950
+11250,2026-03-08,Chattogram,Notebook,Stationery,2,120
+10385,2026-03-08,Dhaka,Pen pack,Stationery,3,150
+11402,2026-03-08,Khulna,Calculator,Electronics,2,700
+10828,2026-03-08,Dhaka,Notebook,Stationery,2,120
+10066,2026-03-09,Dhaka,Earphones,Electronics,2,950
+10090,2026-03-09,Sylhet,Pen pack,Stationery,2,150
+10617,2026-03-10,Khulna,Water bottle,Accessories,2,450
+10919,2026-03-10,Chattogram,Earphones,Electronics,4,950
+10879,2026-03-10,Chattogram,Earphones,Electronics,1,950
+11281,2026-03-10,Dhaka,Earphones,Electronics,3,950
+10032,2026-03-11,Sylhet,Water bottle,Accessories,1,450
+10519,2026-03-11,Dhaka,Water bottle,Accessories,1,450
+10725,2026-03-11,Dhaka,Calculator,Electronics,3,700
+11026,2026-03-11,Khulna,Water bottle,Accessories,3,450
+11182,2026-03-11,Chattogram,Backpack,Bags,1,1800
+10254,2026-03-11,Dhaka,Earphones,Electronics,1,950
+10190,2026-03-11,Chattogram,Earphones,Electronics,3,950
+11486,2026-03-11,Chattogram,Pen pack,Stationery,2,150
+10349,2026-03-11,Rajshahi,Backpack,Bags,4,1800
+10853,2026-03-12,Dhaka,Notebook,Stationery,1,120
+10151,2026-03-12,Dhaka,Desk lamp,Electronics,1,1250
+10189,2026-03-12,Dhaka,Pen pack,Stationery,3,150
+10844,2026-03-12,Dhaka,Pen pack,Stationery,1,150
+10964,2026-03-12,Rajshahi,Earphones,Electronics,2,950
+10775,2026-03-12,Dhaka,Desk lamp,Electronics,4,1250
+10242,2026-03-12,Sylhet,Water bottle,Accessories,4,450
+10547,2026-03-13,Dhaka,Notebook,Stationery,4,120
+10523,2026-03-13,Khulna,Water bottle,Accessories,2,450
+10767,2026-03-13,Dhaka,Pen pack,Stationery,3,150
+10013,2026-03-13,Chattogram,Calculator,Electronics,2,700
+11062,2026-03-13,Chattogram,Pen pack,Stationery,1,150
+10531,2026-03-13,Chattogram,Desk lamp,Electronics,3,1250
+11473,2026-03-13,Rajshahi,Notebook,Stationery,1,120
+11207,2026-03-13,Dhaka,Notebook,Stationery,4,120
+10990,2026-03-13,Dhaka,Pen pack,Stationery,2,150
+11195,2026-03-14,Chattogram,Pen pack,Stationery,1,150
+10901,2026-03-14,Dhaka,Notebook,Stationery,3,120
+11330,2026-03-14,Chattogram,Water bottle,Accessories,2,450
+11303,2026-03-15,Chattogram,Desk lamp,Electronics,1,1250
+10808,2026-03-15,Dhaka,Notebook,Stationery,1,120
+10287,2026-03-15,Sylhet,Notebook,Stationery,4,120
+11014,2026-03-15,Sylhet,Water bottle,Accessories,3,450
+10361,2026-03-15,Sylhet,Notebook,Stationery,1,120
+11131,2026-03-15,Chattogram,Water bottle,Accessories,2,450
+10492,2026-03-15,Chattogram,Pen pack,Stationery,1,150
+10686,2026-03-15,Dhaka,Notebook,Stationery,2,120
+10041,2026-03-16,Dhaka,Notebook,Stationery,1,120
+10662,2026-03-16,Chattogram,Notebook,Stationery,1,120
+10134,2026-03-16,Chattogram,Desk lamp,Electronics,4,1250
+10565,2026-03-16,Khulna,Desk lamp,Electronics,4,1250
+10716,2026-03-16,Chattogram,Desk lamp,Electronics,3,1250
+10624,2026-03-16,Chattogram,Notebook,Stationery,4,120
+10622,2026-03-16,Dhaka,Backpack,Bags,2,1800
+10268,2026-03-16,Dhaka,Pen pack,Stationery,4,150
+10669,2026-03-17,Dhaka,Notebook,Stationery,2,120
+11362,2026-03-17,Dhaka,Earphones,Electronics,1,950
+10634,2026-03-17,Sylhet,Earphones,Electronics,4,950
+10654,2026-03-18,Dhaka,Earphones,Electronics,2,950
+10012,2026-03-18,Dhaka,Earphones,Electronics,3,950
+10829,2026-03-18,Dhaka,Desk lamp,Electronics,2,1250
+10610,2026-03-18,Dhaka,Backpack,Bags,2,1800
+11498,2026-03-18,Dhaka,Water bottle,Accessories,4,450
+11164,2026-03-19,Chattogram,Earphones,Electronics,1,950
+10556,2026-03-19,Dhaka,Water bottle,Accessories,1,450
+10763,2026-03-19,Chattogram,Pen pack,Stationery,2,150
+11280,2026-03-19,Dhaka,Pen pack,Stationery,4,150
+10932,2026-03-19,Dhaka,Earphones,Electronics,2,950
+11228,2026-03-19,Rajshahi,Notebook,Stationery,1,120
+10409,2026-03-19,Rajshahi,Calculator,Electronics,4,700
+10756,2026-03-19,Dhaka,Calculator,Electronics,2,700
+10363,2026-03-19,Khulna,Water bottle,Accessories,4,450
+10658,2026-03-20,Chattogram,Water bottle,Accessories,1,450
+10856,2026-03-20,Dhaka,Pen pack,Stationery,2,150
+11075,2026-03-20,Chattogram,Calculator,Electronics,3,700
+10979,2026-03-20,Chattogram,Earphones,Electronics,1,950
+11370,2026-03-20,Khulna,Notebook,Stationery,1,120
+10977,2026-03-21,Rajshahi,Water bottle,Accessories,1,450
+10482,2026-03-21,Dhaka,Backpack,Bags,1,1800
+10481,2026-03-21,Chattogram,Water bottle,Accessories,2,450
+11203,2026-03-21,Dhaka,Water bottle,Accessories,2,450
+11007,2026-03-21,Dhaka,Calculator,Electronics,2,700
+11284,2026-03-21,Chattogram,Notebook,Stationery,3,120
+11022,2026-03-21,Chattogram,Desk lamp,Electronics,3,1250
+10641,2026-03-21,Chattogram,Pen pack,Stationery,2,150
+11105,2026-03-21,Dhaka,Water bottle,Accessories,1,450
+11144,2026-03-21,Chattogram,Notebook,Stationery,4,120
+11374,2026-03-21,Dhaka,Pen pack,Stationery,2,150
+10529,2026-03-21,Chattogram,Backpack,Bags,4,1800
+10969,2026-03-22,Chattogram,Calculator,Electronics,2,700
+11113,2026-03-22,Dhaka,Calculator,Electronics,1,700
+11494,2026-03-22,Rajshahi,Backpack,Bags,1,1800
+10839,2026-03-22,Dhaka,Notebook,Stationery,1,120
+11103,2026-03-22,Sylhet,Backpack,Bags,3,1800
+11167,2026-03-22,Dhaka,Water bottle,Accessories,4,450
+11038,2026-03-23,Dhaka,Pen pack,Stationery,2,150
+11414,2026-03-23,Chattogram,Pen pack,Stationery,4,150
+11386,2026-03-23,Khulna,Notebook,Stationery,3,120
+10072,2026-03-23,Rajshahi,Pen pack,Stationery,4,150
+10260,2026-03-23,Dhaka,Notebook,Stationery,4,120
+10005,2026-03-23,Rajshahi,Pen pack,Stationery,4,150
+10395,2026-03-23,Dhaka,Pen pack,Stationery,1,150
+10530,2026-03-24,Dhaka,Pen pack,Stationery,1,150
+11176,2026-03-24,Chattogram,Notebook,Stationery,4,120
+10830,2026-03-24,Dhaka,Water bottle,Accessories,1,450
+11442,2026-03-24,Dhaka,Earphones,Electronics,1,950
+10659,2026-03-24,Sylhet,Earphones,Electronics,1,950
+10011,2026-03-24,Dhaka,Pen pack,Stationery,3,150
+10607,2026-03-24,Chattogram,Backpack,Bags,1,1800
+11091,2026-03-24,Chattogram,Backpack,Bags,4,1800
+11441,2026-03-25,Chattogram,Pen pack,Stationery,3,150
+10269,2026-03-25,Khulna,Earphones,Electronics,2,950
+10198,2026-03-25,Khulna,Water bottle,Accessories,2,450
+10169,2026-03-25,Rajshahi,Calculator,Electronics,2,700
+11028,2026-03-25,Sylhet,Notebook,Stationery,3,120
+10773,2026-03-25,Dhaka,Water bottle,Accessories,1,450
+10341,2026-03-26,Khulna,Earphones,Electronics,3,950
+10498,2026-03-26,Chattogram,Earphones,Electronics,3,950
+10216,2026-03-26,Chattogram,Backpack,Bags,2,1800
+10746,2026-03-26,Dhaka,Backpack,Bags,2,1800
+10922,2026-03-26,Chattogram,Earphones,Electronics,1,950
+10342,2026-03-26,Chattogram,Desk lamp,Electronics,3,1250
+10637,2026-03-26,Sylhet,Pen pack,Stationery,2,150
+10884,2026-03-27,Khulna,Pen pack,Stationery,4,150
+11046,2026-03-27,Dhaka,Notebook,Stationery,4,120
+10382,2026-03-27,Rajshahi,Pen pack,Stationery,2,150
+11491,2026-03-27,Dhaka,Water bottle,Accessories,1,450
+10510,2026-03-27,Chattogram,Notebook,Stationery,3,120
+11361,2026-03-27,Chattogram,Notebook,Stationery,4,120
+10584,2026-03-27,Rajshahi,Calculator,Electronics,3,700
+10931,2026-03-27,Chattogram,Notebook,Stationery,2,120
+11077,2026-03-27,Dhaka,Notebook,Stationery,4,120
+10212,2026-03-27,Dhaka,Backpack,Bags,3,1800
+11333,2026-03-28,Sylhet,Water bottle,Accessories,1,450
+10700,2026-03-28,Chattogram,Notebook,Stationery,2,120
+11311,2026-03-28,Sylhet,Pen pack,Stationery,1,150
+10095,2026-03-28,Dhaka,Earphones,Electronics,2,950
+10538,2026-03-28,Dhaka,Notebook,Stationery,3,120
+11197,2026-03-28,Khulna,Notebook,Stationery,1,120
+10691,2026-03-28,Khulna,Water bottle,Accessories,3,450
+10055,2026-03-28,Dhaka,Water bottle,Accessories,4,450
+10833,2026-03-28,Chattogram,Calculator,Electronics,2,700
+11418,2026-03-29,Chattogram,Earphones,Electronics,1,950
+11232,2026-03-29,Rajshahi,Earphones,Electronics,2,950
+10231,2026-03-29,Chattogram,Water bottle,Accessories,2,450
+11301,2026-03-29,Dhaka,Calculator,Electronics,2,700
+11132,2026-03-29,Dhaka,Earphones,Electronics,4,950
+10865,2026-03-29,Chattogram,Desk lamp,Electronics,4,1250
+10765,2026-03-30,Dhaka,Earphones,Electronics,4,950
+10401,2026-03-30,Khulna,Notebook,Stationery,4,120
+10790,2026-03-30,Rajshahi,Notebook,Stationery,3,120
+10255,2026-03-30,Chattogram,Notebook,Stationery,4,120
+11095,2026-03-30,Dhaka,Pen pack,Stationery,3,150
+10981,2026-03-31,Dhaka,Desk lamp,Electronics,3,1250
+10864,2026-03-31,Chattogram,Calculator,Electronics,4,700
+10157,2026-03-31,Dhaka,Pen pack,Stationery,1,150
+10418,2026-03-31,Chattogram,Calculator,Electronics,2,700
+10871,2026-03-31,Khulna,Notebook,Stationery,1,120
+10894,2026-03-31,Sylhet,Backpack,Bags,4,1800
+10730,2026-03-31,Rajshahi,Backpack,Bags,3,1800
+10603,2026-03-31,Sylhet,Notebook,Stationery,4,120
+11444,2026-03-31,Dhaka,Notebook,Stationery,4,120
+10595,2026-03-31,Dhaka,Notebook,Stationery,1,120
+10893,2026-03-31,Chattogram,Pen pack,Stationery,1,150
+11155,2026-04-01,Dhaka,Backpack,Bags,4,1800
+10211,2026-04-01,Khulna,Backpack,Bags,4,1800
+11466,2026-04-01,Chattogram,Notebook,Stationery,1,120
+11417,2026-04-01,Dhaka,Pen pack,Stationery,2,150
+10464,2026-04-01,Rajshahi,Backpack,Bags,1,1800
+10133,2026-04-02,Dhaka,Water bottle,Accessories,4,450
+11287,2026-04-03,Dhaka,Pen pack,Stationery,1,150
+10546,2026-04-03,Chattogram,Notebook,Stationery,3,120
+11341,2026-04-04,Khulna,Desk lamp,Electronics,3,1250
+10130,2026-04-04,Chattogram,Notebook,Stationery,2,120
+10106,2026-04-04,Sylhet,Pen pack,Stationery,3,150
+10845,2026-04-05,Chattogram,Desk lamp,Electronics,3,1250
+11262,2026-04-05,Chattogram,Notebook,Stationery,1,120
+10988,2026-04-06,Dhaka,Desk lamp,Electronics,3,1250
+11455,2026-04-06,Dhaka,Desk lamp,Electronics,1,1250
+11438,2026-04-07,Dhaka,Calculator,Electronics,4,700
+10485,2026-04-07,Khulna,Earphones,Electronics,4,950
+11352,2026-04-08,Chattogram,Backpack,Bags,1,1800
+10109,2026-04-08,Sylhet,Pen pack,Stationery,4,150
+10741,2026-04-08,Dhaka,Water bottle,Accessories,2,450
+10761,2026-04-09,Chattogram,Desk lamp,Electronics,4,1250
+11219,2026-04-09,Rajshahi,Pen pack,Stationery,2,150
+11290,2026-04-10,Dhaka,Notebook,Stationery,3,120
+11365,2026-04-11,Rajshahi,Earphones,Electronics,2,950
+11358,2026-04-11,Rajshahi,Pen pack,Stationery,4,150
+10051,2026-04-11,Rajshahi,Earphones,Electronics,1,950
+11138,2026-04-11,Rajshahi,Calculator,Electronics,1,700
+10128,2026-04-11,Dhaka,Pen pack,Stationery,4,150
+11322,2026-04-12,Chattogram,Earphones,Electronics,1,950
+11231,2026-04-12,Dhaka,Notebook,Stationery,4,120
+11278,2026-04-12,Chattogram,Pen pack,Stationery,2,150
+11090,2026-04-13,Chattogram,Earphones,Electronics,3,950
+10037,2026-04-14,Dhaka,Backpack,Bags,2,1800
+11383,2026-04-14,Dhaka,Notebook,Stationery,4,120
+11421,2026-04-14,Chattogram,Calculator,Electronics,4,700
+10683,2026-04-14,Rajshahi,Pen pack,Stationery,3,150
+11098,2026-04-15,Dhaka,Notebook,Stationery,2,120
+10717,2026-04-15,Dhaka,Backpack,Bags,2,1800
+10487,2026-04-15,Dhaka,Notebook,Stationery,4,120
+10812,2026-04-15,Chattogram,Backpack,Bags,3,1800
+10282,2026-04-15,Dhaka,Notebook,Stationery,2,120
+10251,2026-04-15,Rajshahi,Earphones,Electronics,2,950
+10098,2026-04-15,Chattogram,Water bottle,Accessories,1,450
+10507,2026-04-16,Khulna,Desk lamp,Electronics,2,1250
+10832,2026-04-16,Chattogram,Calculator,Electronics,4,700
+10815,2026-04-16,Chattogram,Calculator,Electronics,1,700
+10275,2026-04-17,Rajshahi,Pen pack,Stationery,2,150
+10491,2026-04-17,Chattogram,Notebook,Stationery,1,120
+10250,2026-04-17,Chattogram,Pen pack,Stationery,1,150
+10521,2026-04-17,Rajshahi,Earphones,Electronics,4,950
+10088,2026-04-17,Sylhet,Pen pack,Stationery,4,150
+11332,2026-04-18,Chattogram,Notebook,Stationery,1,120
+10241,2026-04-18,Sylhet,Water bottle,Accessories,1,450
+10307,2026-04-18,Dhaka,Pen pack,Stationery,1,150
+10987,2026-04-18,Chattogram,Calculator,Electronics,2,700
+10058,2026-04-18,Dhaka,Earphones,Electronics,4,950
+10645,2026-04-18,Dhaka,Water bottle,Accessories,1,450
+10466,2026-04-19,Chattogram,Notebook,Stationery,2,120
+10315,2026-04-19,Khulna,Pen pack,Stationery,4,150
+10246,2026-04-19,Chattogram,Water bottle,Accessories,1,450
+10460,2026-04-19,Dhaka,Backpack,Bags,1,1800
+10967,2026-04-19,Chattogram,Desk lamp,Electronics,4,1250
+11223,2026-04-20,Chattogram,Water bottle,Accessories,4,450
+11151,2026-04-20,Dhaka,Pen pack,Stationery,3,150
+11339,2026-04-20,Chattogram,Pen pack,Stationery,3,150
+10819,2026-04-21,Dhaka,Earphones,Electronics,2,950
+11348,2026-04-21,Dhaka,Calculator,Electronics,3,700
+10318,2026-04-22,Chattogram,Water bottle,Accessories,2,450
+11209,2026-04-22,Dhaka,Notebook,Stationery,1,120
+10312,2026-04-22,Chattogram,Desk lamp,Electronics,2,1250
+10648,2026-04-22,Dhaka,Pen pack,Stationery,4,150
+10054,2026-04-22,Khulna,Pen pack,Stationery,2,150
+11056,2026-04-23,Chattogram,Earphones,Electronics,4,950
+11492,2026-04-23,Khulna,Desk lamp,Electronics,2,1250
+10472,2026-04-23,Khulna,Calculator,Electronics,3,700
+10350,2026-04-24,Dhaka,Earphones,Electronics,2,950
+11430,2026-04-24,Chattogram,Notebook,Stationery,2,120
+11274,2026-04-24,Sylhet,Desk lamp,Electronics,4,1250
+11030,2026-04-24,Chattogram,Desk lamp,Electronics,1,1250
+10693,2026-04-24,Dhaka,Pen pack,Stationery,1,150
+10367,2026-04-25,Chattogram,Desk lamp,Electronics,3,1250
+11387,2026-04-25,Chattogram,Earphones,Electronics,3,950
+10300,2026-04-25,Dhaka,Notebook,Stationery,1,120
+10458,2026-04-25,Chattogram,Calculator,Electronics,2,700
+11194,2026-04-26,Dhaka,Pen pack,Stationery,2,150
+11023,2026-04-26,Sylhet,Earphones,Electronics,4,950
+10158,2026-04-26,Sylhet,Backpack,Bags,3,1800
+10614,2026-04-28,Chattogram,Desk lamp,Electronics,2,1250
+10921,2026-04-28,Sylhet,Pen pack,Stationery,1,150
+10067,2026-04-28,Chattogram,Backpack,Bags,4,1800
+11397,2026-04-28,Rajshahi,Earphones,Electronics,4,950
+10715,2026-04-28,Chattogram,Notebook,Stationery,2,120
+10842,2026-04-29,Sylhet,Notebook,Stationery,4,120
+10569,2026-04-29,Dhaka,Water bottle,Accessories,3,450
+10814,2026-04-29,Dhaka,Notebook,Stationery,4,120
+10456,2026-04-29,Khulna,Pen pack,Stationery,2,150
+10768,2026-04-29,Sylhet,Earphones,Electronics,2,950
+11456,2026-04-30,Chattogram,Desk lamp,Electronics,3,1250
+11183,2026-04-30,Chattogram,Water bottle,Accessories,4,450
+10947,2026-04-30,Rajshahi,Backpack,Bags,3,1800
+11156,2026-04-30,Dhaka,Desk lamp,Electronics,1,1250
+10770,2026-04-30,Chattogram,Desk lamp,Electronics,3,1250
+11257,2026-05-01,Dhaka,Desk lamp,Electronics,1,1250
+10089,2026-05-01,Chattogram,Notebook,Stationery,4,120
+10428,2026-05-01,Rajshahi,Backpack,Bags,3,1800
+11079,2026-05-01,Khulna,Pen pack,Stationery,4,150
+10804,2026-05-01,Dhaka,Pen pack,Stationery,2,150
+10176,2026-05-02,Chattogram,Notebook,Stationery,1,120
+11277,2026-05-02,Chattogram,Notebook,Stationery,3,120
+10145,2026-05-02,Chattogram,Pen pack,Stationery,1,150
+10415,2026-05-03,Chattogram,Calculator,Electronics,1,700
+11066,2026-05-03,Sylhet,Notebook,Stationery,3,120
+10570,2026-05-04,Rajshahi,Notebook,Stationery,3,120
+10308,2026-05-05,Dhaka,Notebook,Stationery,1,120
+10479,2026-05-05,Dhaka,Backpack,Bags,2,1800
+10119,2026-05-05,Chattogram,Backpack,Bags,3,1800
+10501,2026-05-05,Dhaka,Notebook,Stationery,4,120
+10600,2026-05-05,Khulna,Notebook,Stationery,2,120
+11018,2026-05-06,Chattogram,Water bottle,Accessories,3,450
+11422,2026-05-06,Dhaka,Earphones,Electronics,4,950
+10533,2026-05-06,Dhaka,Notebook,Stationery,1,120
+11495,2026-05-06,Chattogram,Pen pack,Stationery,3,150
+11065,2026-05-07,Dhaka,Pen pack,Stationery,1,150
+11451,2026-05-08,Chattogram,Water bottle,Accessories,3,450
+10103,2026-05-08,Chattogram,Notebook,Stationery,4,120
+10143,2026-05-08,Dhaka,Notebook,Stationery,2,120
+11054,2026-05-08,Khulna,Earphones,Electronics,3,950
+10961,2026-05-09,Sylhet,Backpack,Bags,3,1800
+10483,2026-05-09,Chattogram,Earphones,Electronics,1,950
+11019,2026-05-09,Khulna,Notebook,Stationery,1,120
+10148,2026-05-09,Khulna,Desk lamp,Electronics,4,1250
+10820,2026-05-10,Chattogram,Pen pack,Stationery,1,150
+11369,2026-05-10,Khulna,Water bottle,Accessories,3,450
+10942,2026-05-11,Khulna,Notebook,Stationery,3,120
+10875,2026-05-11,Khulna,Pen pack,Stationery,2,150
+10414,2026-05-11,Khulna,Water bottle,Accessories,2,450
+10273,2026-05-11,Khulna,Calculator,Electronics,2,700
+10777,2026-05-12,Rajshahi,Notebook,Stationery,3,120
+10548,2026-05-12,Dhaka,Pen pack,Stationery,1,150
+10739,2026-05-12,Dhaka,Earphones,Electronics,3,950
+10065,2026-05-13,Dhaka,Earphones,Electronics,2,950
+11283,2026-05-13,Rajshahi,Water bottle,Accessories,3,450
+11150,2026-05-13,Dhaka,Notebook,Stationery,4,120
+10551,2026-05-14,Chattogram,Earphones,Electronics,1,950
+10925,2026-05-14,Dhaka,Water bottle,Accessories,3,450
+11493,2026-05-14,Chattogram,Desk lamp,Electronics,1,1250
+11437,2026-05-14,Dhaka,Notebook,Stationery,3,120
+10516,2026-05-15,Chattogram,Calculator,Electronics,1,700
+10306,2026-05-15,Rajshahi,Notebook,Stationery,2,120
+11292,2026-05-15,Chattogram,Notebook,Stationery,3,120
+10136,2026-05-15,Sylhet,Notebook,Stationery,2,120
+10014,2026-05-15,Dhaka,Water bottle,Accessories,2,450
+11390,2026-05-15,Chattogram,Calculator,Electronics,3,700
+10469,2026-05-16,Dhaka,Backpack,Bags,3,1800
+10486,2026-05-16,Chattogram,Notebook,Stationery,1,120
+10332,2026-05-16,Khulna,Notebook,Stationery,3,120
+11317,2026-05-16,Chattogram,Pen pack,Stationery,4,150
+10608,2026-05-16,Dhaka,Calculator,Electronics,4,700
+10818,2026-05-17,Chattogram,Desk lamp,Electronics,1,1250
+10657,2026-05-17,Dhaka,Earphones,Electronics,2,950
+11110,2026-05-17,Chattogram,Pen pack,Stationery,2,150
+10914,2026-05-18,Rajshahi,Earphones,Electronics,4,950
+10809,2026-05-19,Dhaka,Notebook,Stationery,1,120
+10446,2026-05-19,Chattogram,Notebook,Stationery,2,120
+10437,2026-05-19,Sylhet,Earphones,Electronics,4,950
+10689,2026-05-19,Sylhet,Desk lamp,Electronics,3,1250
+10639,2026-05-19,Rajshahi,Water bottle,Accessories,1,450
+11477,2026-05-20,Chattogram,Notebook,Stationery,3,120
+10344,2026-05-20,Dhaka,Backpack,Bags,3,1800
+10751,2026-05-20,Dhaka,Pen pack,Stationery,1,150
+10243,2026-05-20,Chattogram,Pen pack,Stationery,4,150
+10256,2026-05-21,Chattogram,Notebook,Stationery,4,120
+10506,2026-05-21,Sylhet,Backpack,Bags,4,1800
+11343,2026-05-21,Khulna,Water bottle,Accessories,2,450
+10563,2026-05-21,Chattogram,Notebook,Stationery,2,120
+10797,2026-05-21,Chattogram,Earphones,Electronics,3,950
+11120,2026-05-22,Sylhet,Notebook,Stationery,2,120
+11269,2026-05-22,Dhaka,Water bottle,Accessories,2,450
+11470,2026-05-22,Khulna,Notebook,Stationery,3,120
+11395,2026-05-23,Khulna,Backpack,Bags,3,1800
+11320,2026-05-23,Chattogram,Calculator,Electronics,3,700
+11401,2026-05-23,Chattogram,Pen pack,Stationery,1,150
+11146,2026-05-23,Chattogram,Pen pack,Stationery,3,150
+11024,2026-05-23,Chattogram,Pen pack,Stationery,3,150
+10451,2026-05-24,Dhaka,Backpack,Bags,2,1800
+10461,2026-05-24,Chattogram,Pen pack,Stationery,2,150
+10027,2026-05-24,Dhaka,Pen pack,Stationery,2,150
+10760,2026-05-24,Rajshahi,Notebook,Stationery,1,120
+10386,2026-05-24,Sylhet,Water bottle,Accessories,3,450
+10975,2026-05-24,Sylhet,Backpack,Bags,1,1800
+10665,2026-05-24,Dhaka,Notebook,Stationery,3,120
+11074,2026-05-24,Rajshahi,Desk lamp,Electronics,4,1250
+10171,2026-05-24,Khulna,Water bottle,Accessories,4,450
+11276,2026-05-24,Rajshahi,Desk lamp,Electronics,4,1250
+11073,2026-05-25,Dhaka,Desk lamp,Electronics,1,1250
+10655,2026-05-25,Chattogram,Pen pack,Stationery,3,150
+10010,2026-05-25,Rajshahi,Notebook,Stationery,4,120
+10427,2026-05-25,Khulna,Pen pack,Stationery,1,150
+10093,2026-05-25,Dhaka,Notebook,Stationery,4,120
+10817,2026-05-26,Chattogram,Water bottle,Accessories,3,450
+11160,2026-05-26,Dhaka,Calculator,Electronics,3,700
+10732,2026-05-26,Chattogram,Notebook,Stationery,4,120
+10688,2026-05-26,Khulna,Desk lamp,Electronics,4,1250
+10957,2026-05-26,Chattogram,Calculator,Electronics,3,700
+10339,2026-05-27,Chattogram,Pen pack,Stationery,4,150
+11044,2026-05-27,Dhaka,Pen pack,Stationery,4,150
+10504,2026-05-27,Rajshahi,Desk lamp,Electronics,4,1250
+10675,2026-05-27,Chattogram,Pen pack,Stationery,3,150
+10561,2026-05-28,Khulna,Notebook,Stationery,4,120
+10782,2026-05-28,Sylhet,Notebook,Stationery,2,120
+10524,2026-05-28,Dhaka,Notebook,Stationery,4,120
+11188,2026-05-29,Dhaka,Water bottle,Accessories,2,450
+11499,2026-05-30,Chattogram,Pen pack,Stationery,4,150
+11179,2026-05-30,Chattogram,Earphones,Electronics,1,950
+10166,2026-05-30,Dhaka,Backpack,Bags,3,1800
+10358,2026-06-01,Sylhet,Notebook,Stationery,4,120
+11162,2026-06-01,Chattogram,Notebook,Stationery,4,120
+11334,2026-06-02,Dhaka,Calculator,Electronics,4,700
+10736,2026-06-02,Khulna,Calculator,Electronics,4,700
+11475,2026-06-02,Chattogram,Notebook,Stationery,4,120
+10540,2026-06-02,Dhaka,Earphones,Electronics,4,950
+10708,2026-06-03,Chattogram,Backpack,Bags,3,1800
+10549,2026-06-03,Chattogram,Earphones,Electronics,4,950
+11420,2026-06-04,Rajshahi,Backpack,Bags,3,1800
+10974,2026-06-04,Chattogram,Pen pack,Stationery,3,150
+11279,2026-06-04,Chattogram,Earphones,Electronics,4,950
+11189,2026-06-04,Chattogram,Notebook,Stationery,4,120
+11482,2026-06-05,Dhaka,Pen pack,Stationery,4,150
+10494,2026-06-05,Chattogram,Desk lamp,Electronics,4,1250
+11359,2026-06-05,Khulna,Notebook,Stationery,1,120
+10499,2026-06-05,Khulna,Notebook,Stationery,3,120
+10379,2026-06-06,Khulna,Pen pack,Stationery,2,150
+11086,2026-06-06,Chattogram,Earphones,Electronics,3,950
+10031,2026-06-06,Dhaka,Pen pack,Stationery,3,150
+11346,2026-06-07,Chattogram,Water bottle,Accessories,2,450
+11181,2026-06-07,Sylhet,Notebook,Stationery,3,120
+11243,2026-06-07,Dhaka,Notebook,Stationery,1,120
+10928,2026-06-08,Dhaka,Pen pack,Stationery,3,150
+10968,2026-06-09,Chattogram,Notebook,Stationery,3,120
+11245,2026-06-09,Dhaka,Notebook,Stationery,1,120
+10354,2026-06-09,Dhaka,Pen pack,Stationery,1,150
+10463,2026-06-09,Dhaka,Notebook,Stationery,2,120
+10934,2026-06-09,Dhaka,Pen pack,Stationery,2,150
+10923,2026-06-09,Khulna,Pen pack,Stationery,4,150
+11031,2026-06-09,Khulna,Calculator,Electronics,2,700
+10941,2026-06-09,Chattogram,Earphones,Electronics,2,950
+10015,2026-06-09,Chattogram,Pen pack,Stationery,3,150
+10049,2026-06-10,Dhaka,Notebook,Stationery,3,120
+11439,2026-06-10,Dhaka,Water bottle,Accessories,2,450
+10378,2026-06-10,Rajshahi,Pen pack,Stationery,4,150
+11428,2026-06-10,Chattogram,Backpack,Bags,3,1800
+10753,2026-06-10,Chattogram,Water bottle,Accessories,1,450
+10671,2026-06-10,Dhaka,Pen pack,Stationery,4,150
+11435,2026-06-11,Rajshahi,Notebook,Stationery,3,120
+11170,2026-06-11,Sylhet,Notebook,Stationery,3,120
+10043,2026-06-11,Dhaka,Notebook,Stationery,1,120
+11304,2026-06-11,Dhaka,Notebook,Stationery,2,120
+10940,2026-06-12,Chattogram,Earphones,Electronics,1,950
+11057,2026-06-12,Dhaka,Backpack,Bags,2,1800
+11141,2026-06-12,Sylhet,Backpack,Bags,4,1800
+11192,2026-06-12,Dhaka,Notebook,Stationery,3,120
+10026,2026-06-13,Dhaka,Notebook,Stationery,4,120
+10124,2026-06-13,Dhaka,Water bottle,Accessories,2,450
+10030,2026-06-13,Dhaka,Notebook,Stationery,3,120
+10596,2026-06-13,Dhaka,Backpack,Bags,1,1800
+10404,2026-06-13,Chattogram,Water bottle,Accessories,1,450
+11112,2026-06-13,Sylhet,Backpack,Bags,3,1800
+11071,2026-06-14,Rajshahi,Notebook,Stationery,2,120
+10138,2026-06-14,Chattogram,Earphones,Electronics,4,950
+10364,2026-06-14,Dhaka,Notebook,Stationery,2,120
+11416,2026-06-14,Dhaka,Notebook,Stationery,1,120
+10629,2026-06-14,Sylhet,Desk lamp,Electronics,3,1250
+10110,2026-06-15,Dhaka,Pen pack,Stationery,2,150
+10149,2026-06-15,Dhaka,Notebook,Stationery,4,120
+10906,2026-06-15,Dhaka,Notebook,Stationery,4,120
+10284,2026-06-15,Rajshahi,Pen pack,Stationery,1,150
+11006,2026-06-15,Rajshahi,Earphones,Electronics,3,950
+11226,2026-06-16,Khulna,Desk lamp,Electronics,2,1250
+10861,2026-06-16,Dhaka,Desk lamp,Electronics,4,1250
+10139,2026-06-16,Chattogram,Notebook,Stationery,1,120
+10682,2026-06-16,Dhaka,Calculator,Electronics,1,700
+11004,2026-06-16,Dhaka,Pen pack,Stationery,4,150
+11270,2026-06-17,Dhaka,Earphones,Electronics,1,950
+10184,2026-06-17,Chattogram,Notebook,Stationery,2,120
+10737,2026-06-17,Sylhet,Notebook,Stationery,1,120
+10525,2026-06-17,Rajshahi,Water bottle,Accessories,3,450
+10430,2026-06-17,Dhaka,Pen pack,Stationery,2,150
+10104,2026-06-17,Rajshahi,Notebook,Stationery,4,120
+10362,2026-06-18,Rajshahi,Calculator,Electronics,3,700
+11335,2026-06-20,Sylhet,Calculator,Electronics,3,700
+11253,2026-06-21,Chattogram,Desk lamp,Electronics,2,1250
+11476,2026-06-22,Dhaka,Backpack,Bags,3,1800
+10366,2026-06-22,Chattogram,Pen pack,Stationery,2,150
+11458,2026-06-22,Sylhet,Notebook,Stationery,4,120
+10288,2026-06-22,Chattogram,Notebook,Stationery,3,120
+10200,2026-06-23,Dhaka,Earphones,Electronics,3,950
+10959,2026-06-23,Rajshahi,Earphones,Electronics,3,950
+10252,2026-06-24,Dhaka,Calculator,Electronics,1,700
+10048,2026-06-24,Sylhet,Earphones,Electronics,2,950
+10966,2026-06-24,Dhaka,Desk lamp,Electronics,4,1250
+10718,2026-06-24,Chattogram,Notebook,Stationery,3,120
+11324,2026-06-25,Dhaka,Water bottle,Accessories,4,450
+10986,2026-06-25,Chattogram,Water bottle,Accessories,1,450
+11052,2026-06-25,Chattogram,Water bottle,Accessories,4,450
+10311,2026-06-25,Khulna,Pen pack,Stationery,1,150
+10508,2026-06-26,Chattogram,Water bottle,Accessories,1,450
+10713,2026-06-26,Dhaka,Calculator,Electronics,4,700
+11088,2026-06-27,Dhaka,Desk lamp,Electronics,1,1250
+11258,2026-06-27,Khulna,Notebook,Stationery,1,120
+10313,2026-06-27,Dhaka,Backpack,Bags,2,1800
+10094,2026-06-27,Chattogram,Notebook,Stationery,2,120
+10898,2026-06-27,Khulna,Desk lamp,Electronics,2,1250
+11140,2026-06-28,Rajshahi,Calculator,Electronics,3,700
+10868,2026-06-28,Chattogram,Pen pack,Stationery,4,150
+10705,2026-06-28,Dhaka,Pen pack,Stationery,2,150
+10631,2026-06-28,Dhaka,Pen pack,Stationery,3,150
+10439,2026-06-28,Dhaka,Desk lamp,Electronics,4,1250
+11114,2026-06-28,Dhaka,Notebook,Stationery,2,120
+10016,2026-06-29,Dhaka,Pen pack,Stationery,2,150
+10421,2026-06-29,Dhaka,Backpack,Bags,1,1800
+10449,2026-06-29,Rajshahi,Pen pack,Stationery,2,150
+11462,2026-06-29,Chattogram,Pen pack,Stationery,1,150
+10083,2026-06-29,Rajshahi,Water bottle,Accessories,4,450
+11196,2026-06-30,Chattogram,Desk lamp,Electronics,4,1250
+11291,2026-06-30,Sylhet,Notebook,Stationery,3,120
+10475,2026-07-01,Chattogram,Earphones,Electronics,3,950
+10457,2026-07-01,Rajshahi,Earphones,Electronics,3,950
+10434,2026-07-01,Dhaka,Water bottle,Accessories,3,450
+10720,2026-07-02,Chattogram,Calculator,Electronics,2,700
+11225,2026-07-02,Chattogram,Water bottle,Accessories,2,450
+11344,2026-07-03,Chattogram,Water bottle,Accessories,2,450
+10433,2026-07-03,Dhaka,Pen pack,Stationery,3,150
+11050,2026-07-03,Dhaka,Notebook,Stationery,4,120
+10239,2026-07-04,Dhaka,Notebook,Stationery,1,120
+10824,2026-07-04,Sylhet,Notebook,Stationery,4,120
+10798,2026-07-04,Dhaka,Pen pack,Stationery,3,150
+11059,2026-07-04,Rajshahi,Calculator,Electronics,3,700
+10696,2026-07-05,Dhaka,Notebook,Stationery,4,120
+10192,2026-07-05,Rajshahi,Pen pack,Stationery,4,150
+10796,2026-07-06,Chattogram,Pen pack,Stationery,1,150
+10087,2026-07-06,Dhaka,Earphones,Electronics,4,950
+10592,2026-07-06,Dhaka,Pen pack,Stationery,4,150
+11096,2026-07-06,Chattogram,Pen pack,Stationery,4,150
+10079,2026-07-06,Khulna,Calculator,Electronics,1,700
+10670,2026-07-07,Dhaka,Calculator,Electronics,1,700
+10701,2026-07-07,Dhaka,Water bottle,Accessories,1,450
+10331,2026-07-08,Sylhet,Notebook,Stationery,3,120
+10205,2026-07-08,Chattogram,Notebook,Stationery,2,120
+10223,2026-07-08,Dhaka,Earphones,Electronics,4,950
+10407,2026-07-08,Chattogram,Backpack,Bags,1,1800
+10132,2026-07-08,Rajshahi,Notebook,Stationery,4,120
+11315,2026-07-09,Chattogram,Notebook,Stationery,3,120
+10951,2026-07-09,Chattogram,Notebook,Stationery,4,120
+10938,2026-07-10,Khulna,Water bottle,Accessories,2,450
+10843,2026-07-10,Sylhet,Desk lamp,Electronics,3,1250
+10698,2026-07-10,Chattogram,Pen pack,Stationery,2,150
+10259,2026-07-10,Dhaka,Calculator,Electronics,1,700
+11368,2026-07-10,Chattogram,Notebook,Stationery,1,120
+10474,2026-07-10,Dhaka,Water bottle,Accessories,1,450
+10488,2026-07-11,Dhaka,Notebook,Stationery,1,120
+11124,2026-07-11,Dhaka,Notebook,Stationery,1,120
+11152,2026-07-11,Chattogram,Calculator,Electronics,3,700
+10707,2026-07-11,Chattogram,Notebook,Stationery,2,120
+10142,2026-07-11,Chattogram,Backpack,Bags,3,1800
+10478,2026-07-12,Chattogram,Pen pack,Stationery,4,150
+10902,2026-07-12,Khulna,Notebook,Stationery,4,120
+11017,2026-07-12,Chattogram,Pen pack,Stationery,2,150
+10762,2026-07-13,Dhaka,Notebook,Stationery,1,120
+11153,2026-07-13,Rajshahi,Notebook,Stationery,3,120
+10703,2026-07-14,Dhaka,Notebook,Stationery,1,120
+10847,2026-07-14,Chattogram,Earphones,Electronics,3,950
+10107,2026-07-15,Sylhet,Notebook,Stationery,4,120
+11118,2026-07-15,Chattogram,Backpack,Bags,2,1800
+11133,2026-07-15,Dhaka,Backpack,Bags,4,1800
+10060,2026-07-15,Dhaka,Notebook,Stationery,4,120
+10194,2026-07-15,Dhaka,Calculator,Electronics,4,700
+10441,2026-07-16,Dhaka,Pen pack,Stationery,4,150
+10167,2026-07-16,Khulna,Notebook,Stationery,2,120
+11045,2026-07-16,Rajshahi,Notebook,Stationery,3,120
+10678,2026-07-17,Dhaka,Water bottle,Accessories,1,450
+10400,2026-07-17,Dhaka,Backpack,Bags,1,1800
+11238,2026-07-18,Rajshahi,Pen pack,Stationery,2,150
+10052,2026-07-18,Sylhet,Water bottle,Accessories,1,450
+11148,2026-07-18,Sylhet,Water bottle,Accessories,1,450
+10383,2026-07-19,Rajshahi,Notebook,Stationery,2,120
+10578,2026-07-19,Sylhet,Desk lamp,Electronics,1,1250
+10862,2026-07-19,Sylhet,Notebook,Stationery,3,120
+10165,2026-07-20,Chattogram,Notebook,Stationery,4,120
+11092,2026-07-20,Dhaka,Notebook,Stationery,4,120
+10778,2026-07-20,Rajshahi,Notebook,Stationery,1,120
+10982,2026-07-20,Rajshahi,Pen pack,Stationery,1,150
+11084,2026-07-21,Khulna,Earphones,Electronics,1,950
+10061,2026-07-21,Chattogram,Earphones,Electronics,4,950
+10857,2026-07-21,Chattogram,Notebook,Stationery,3,120
+10636,2026-07-22,Chattogram,Water bottle,Accessories,4,450
+10594,2026-07-22,Chattogram,Earphones,Electronics,4,950
+11342,2026-07-22,Khulna,Desk lamp,Electronics,4,1250
+11169,2026-07-23,Sylhet,Water bottle,Accessories,3,450
+10225,2026-07-23,Dhaka,Notebook,Stationery,1,120
+10203,2026-07-23,Sylhet,Notebook,Stationery,3,120
+10794,2026-07-23,Dhaka,Calculator,Electronics,4,700
+11377,2026-07-23,Dhaka,Notebook,Stationery,4,120
+10846,2026-07-23,Dhaka,Desk lamp,Electronics,2,1250
+10023,2026-07-24,Khulna,Earphones,Electronics,2,950
+11157,2026-07-24,Chattogram,Pen pack,Stationery,3,150
+10589,2026-07-24,Dhaka,Desk lamp,Electronics,1,1250
+11271,2026-07-25,Chattogram,Water bottle,Accessories,2,450
+10899,2026-07-26,Dhaka,Desk lamp,Electronics,1,1250
+11248,2026-07-26,Dhaka,Notebook,Stationery,2,120
+10568,2026-07-26,Chattogram,Desk lamp,Electronics,4,1250
+11316,2026-07-26,Khulna,Water bottle,Accessories,1,450
+10452,2026-07-27,Chattogram,Notebook,Stationery,4,120
+11354,2026-07-27,Khulna,Pen pack,Stationery,4,150
+10543,2026-07-27,Dhaka,Calculator,Electronics,1,700
+11288,2026-07-27,Chattogram,Earphones,Electronics,2,950
+10271,2026-07-27,Dhaka,Pen pack,Stationery,3,150
+10710,2026-07-27,Dhaka,Notebook,Stationery,2,120
+10019,2026-07-28,Dhaka,Pen pack,Stationery,1,150
+11384,2026-07-28,Khulna,Desk lamp,Electronics,1,1250
+11003,2026-07-28,Dhaka,Water bottle,Accessories,1,450
+10991,2026-07-28,Rajshahi,Pen pack,Stationery,2,150
+11325,2026-07-28,Khulna,Earphones,Electronics,1,950
+10949,2026-07-29,Dhaka,Earphones,Electronics,1,950
+10001,2026-07-29,Chattogram,Water bottle,Accessories,1,450
+10365,2026-07-30,Sylhet,Earphones,Electronics,1,950
+10122,2026-07-30,Chattogram,Earphones,Electronics,4,950
+11134,2026-07-30,Dhaka,Water bottle,Accessories,3,450
+10172,2026-07-30,Chattogram,Pen pack,Stationery,4,150
+10214,2026-07-30,Chattogram,Backpack,Bags,4,1800
+10029,2026-07-31,Dhaka,Water bottle,Accessories,1,450
+10155,2026-07-31,Khulna,Water bottle,Accessories,3,450
+11053,2026-07-31,Chattogram,Earphones,Electronics,2,950
+10638,2026-07-31,Khulna,Notebook,Stationery,4,120
+10526,2026-08-01,Sylhet,Pen pack,Stationery,2,150
+10438,2026-08-01,Dhaka,Pen pack,Stationery,1,150
+10228,2026-08-01,Chattogram,Notebook,Stationery,4,120
+10889,2026-08-01,Dhaka,Calculator,Electronics,4,700
+10173,2026-08-02,Chattogram,Notebook,Stationery,4,120
+11299,2026-08-02,Khulna,Pen pack,Stationery,3,150
+10643,2026-08-02,Khulna,Desk lamp,Electronics,4,1250
+10834,2026-08-03,Dhaka,Calculator,Electronics,1,700
+11337,2026-08-03,Sylhet,Notebook,Stationery,1,120
+10882,2026-08-03,Dhaka,Desk lamp,Electronics,4,1250
+10062,2026-08-03,Rajshahi,Pen pack,Stationery,2,150
+10840,2026-08-03,Khulna,Water bottle,Accessories,4,450
+10522,2026-08-03,Chattogram,Water bottle,Accessories,3,450
+10224,2026-08-04,Dhaka,Notebook,Stationery,1,120
+11184,2026-08-04,Dhaka,Earphones,Electronics,1,950
+11069,2026-08-04,Chattogram,Water bottle,Accessories,4,450
+10045,2026-08-04,Sylhet,Pen pack,Stationery,3,150
+10552,2026-08-04,Dhaka,Water bottle,Accessories,2,450
+10086,2026-08-05,Rajshahi,Notebook,Stationery,3,120
+10905,2026-08-05,Dhaka,Backpack,Bags,4,1800
+10455,2026-08-05,Dhaka,Notebook,Stationery,4,120
+10301,2026-08-05,Khulna,Water bottle,Accessories,2,450
+11381,2026-08-06,Sylhet,Notebook,Stationery,4,120
+10520,2026-08-06,Chattogram,Water bottle,Accessories,3,450
+10412,2026-08-06,Dhaka,Pen pack,Stationery,3,150
+10294,2026-08-06,Dhaka,Notebook,Stationery,1,120
+11407,2026-08-07,Dhaka,Notebook,Stationery,1,120
+10699,2026-08-07,Chattogram,Notebook,Stationery,4,120
+11450,2026-08-07,Dhaka,Calculator,Electronics,1,700
+11293,2026-08-08,Sylhet,Water bottle,Accessories,2,450
+10237,2026-08-09,Rajshahi,Notebook,Stationery,2,120
+11102,2026-08-09,Dhaka,Pen pack,Stationery,4,150
+11469,2026-08-09,Dhaka,Earphones,Electronics,1,950
+11143,2026-08-10,Chattogram,Notebook,Stationery,4,120
+11350,2026-08-11,Dhaka,Earphones,Electronics,1,950
+10244,2026-08-11,Khulna,Calculator,Electronics,2,700
+10970,2026-08-11,Rajshahi,Backpack,Bags,1,1800
+11247,2026-08-11,Chattogram,Calculator,Electronics,4,700
+10542,2026-08-11,Dhaka,Earphones,Electronics,4,950
+10202,2026-08-12,Sylhet,Desk lamp,Electronics,2,1250
+11312,2026-08-12,Khulna,Pen pack,Stationery,3,150
+10102,2026-08-12,Chattogram,Backpack,Bags,2,1800
+11393,2026-08-12,Chattogram,Notebook,Stationery,2,120
+10168,2026-08-12,Dhaka,Notebook,Stationery,4,120
+10074,2026-08-13,Chattogram,Earphones,Electronics,3,950
+10962,2026-08-13,Rajshahi,Notebook,Stationery,3,120
+10752,2026-08-13,Chattogram,Calculator,Electronics,2,700
+10227,2026-08-13,Sylhet,Pen pack,Stationery,2,150
+11021,2026-08-14,Chattogram,Pen pack,Stationery,3,150
+11314,2026-08-14,Dhaka,Notebook,Stationery,2,120
+10248,2026-08-14,Dhaka,Earphones,Electronics,4,950
+10577,2026-08-14,Sylhet,Water bottle,Accessories,3,450
+11297,2026-08-15,Chattogram,Water bottle,Accessories,4,450
+10590,2026-08-15,Chattogram,Earphones,Electronics,2,950
+10476,2026-08-15,Khulna,Pen pack,Stationery,1,150
+11310,2026-08-15,Dhaka,Pen pack,Stationery,1,150
+10993,2026-08-16,Chattogram,Notebook,Stationery,3,120
+10575,2026-08-16,Sylhet,Notebook,Stationery,3,120
+10071,2026-08-17,Chattogram,Backpack,Bags,1,1800
+10825,2026-08-17,Dhaka,Calculator,Electronics,4,700
+10360,2026-08-17,Sylhet,Calculator,Electronics,2,700
+11239,2026-08-17,Khulna,Earphones,Electronics,2,950
+10419,2026-08-17,Chattogram,Notebook,Stationery,2,120
+11033,2026-08-18,Chattogram,Calculator,Electronics,3,700
+11415,2026-08-18,Chattogram,Notebook,Stationery,3,120
+10281,2026-08-18,Dhaka,Water bottle,Accessories,2,450
+11394,2026-08-18,Chattogram,Backpack,Bags,1,1800
+10063,2026-08-19,Dhaka,Water bottle,Accessories,2,450
+10153,2026-08-19,Chattogram,Notebook,Stationery,2,120
+10897,2026-08-19,Chattogram,Notebook,Stationery,2,120
+11478,2026-08-19,Chattogram,Earphones,Electronics,1,950
+11500,2026-08-19,Rajshahi,Calculator,Electronics,4,700
+10591,2026-08-20,Chattogram,Water bottle,Accessories,2,450
+10454,2026-08-20,Sylhet,Desk lamp,Electronics,2,1250
+10477,2026-08-20,Chattogram,Earphones,Electronics,4,950
+11340,2026-08-20,Dhaka,Pen pack,Stationery,1,150
+10196,2026-08-20,Dhaka,Notebook,Stationery,2,120
+10800,2026-08-20,Sylhet,Pen pack,Stationery,1,150
+11338,2026-08-20,Rajshahi,Backpack,Bags,4,1800
+11425,2026-08-21,Chattogram,Water bottle,Accessories,3,450
+11424,2026-08-21,Dhaka,Water bottle,Accessories,4,450
+10612,2026-08-21,Dhaka,Notebook,Stationery,3,120
+11305,2026-08-21,Dhaka,Notebook,Stationery,2,120
+10393,2026-08-21,Khulna,Water bottle,Accessories,3,450
+10518,2026-08-22,Chattogram,Calculator,Electronics,3,700
+10108,2026-08-22,Dhaka,Pen pack,Stationery,3,150
+10620,2026-08-23,Chattogram,Pen pack,Stationery,4,150
+10495,2026-08-23,Dhaka,Desk lamp,Electronics,2,1250
+10719,2026-08-24,Chattogram,Backpack,Bags,1,1800
+11273,2026-08-24,Dhaka,Backpack,Bags,3,1800
+10035,2026-08-26,Dhaka,Notebook,Stationery,3,120
+10911,2026-08-26,Chattogram,Pen pack,Stationery,4,150
+10416,2026-08-26,Chattogram,Earphones,Electronics,3,950
+10785,2026-08-27,Chattogram,Desk lamp,Electronics,3,1250
+11336,2026-08-27,Chattogram,Pen pack,Stationery,4,150
+10599,2026-08-27,Dhaka,Desk lamp,Electronics,2,1250
+11078,2026-08-27,Dhaka,Water bottle,Accessories,2,450
+10837,2026-08-28,Dhaka,Pen pack,Stationery,4,150
+10647,2026-08-28,Rajshahi,Desk lamp,Electronics,4,1250
+11331,2026-08-28,Chattogram,Notebook,Stationery,2,120
+11412,2026-08-28,Dhaka,Pen pack,Stationery,2,150
+11389,2026-08-28,Chattogram,Notebook,Stationery,1,120
+10955,2026-08-28,Dhaka,Earphones,Electronics,2,950
+11490,2026-08-29,Rajshahi,Notebook,Stationery,3,120
+10411,2026-08-30,Chattogram,Water bottle,Accessories,4,450
+11213,2026-08-30,Sylhet,Earphones,Electronics,1,950
+10625,2026-08-30,Khulna,Notebook,Stationery,3,120
+10863,2026-08-30,Chattogram,Pen pack,Stationery,4,150
+11264,2026-09-01,Dhaka,Water bottle,Accessories,1,450
+11159,2026-09-01,Dhaka,Backpack,Bags,3,1800
+10849,2026-09-01,Dhaka,Earphones,Electronics,3,950
+11302,2026-09-01,Chattogram,Calculator,Electronics,1,700
+10511,2026-09-01,Sylhet,Notebook,Stationery,2,120
+10448,2026-09-01,Rajshahi,Desk lamp,Electronics,1,1250
+10391,2026-09-01,Dhaka,Water bottle,Accessories,4,450
+10535,2026-09-02,Chattogram,Pen pack,Stationery,4,150
+10877,2026-09-02,Chattogram,Notebook,Stationery,4,120
+10276,2026-09-03,Chattogram,Calculator,Electronics,3,700
+10927,2026-09-03,Dhaka,Pen pack,Stationery,2,150
+10781,2026-09-03,Khulna,Pen pack,Stationery,3,150
+11202,2026-09-03,Chattogram,Desk lamp,Electronics,3,1250
+10323,2026-09-03,Dhaka,Desk lamp,Electronics,3,1250
+10470,2026-09-03,Dhaka,Desk lamp,Electronics,1,1250
+10651,2026-09-04,Dhaka,Desk lamp,Electronics,2,1250
+11275,2026-09-04,Chattogram,Backpack,Bags,1,1800
+11363,2026-09-04,Chattogram,Pen pack,Stationery,3,150
+11472,2026-09-04,Chattogram,Earphones,Electronics,4,950
+11129,2026-09-05,Dhaka,Notebook,Stationery,2,120
+11216,2026-09-05,Chattogram,Pen pack,Stationery,1,150
+10154,2026-09-05,Chattogram,Calculator,Electronics,3,700
+11259,2026-09-06,Chattogram,Earphones,Electronics,3,950
+10980,2026-09-06,Dhaka,Water bottle,Accessories,3,450
+11070,2026-09-06,Dhaka,Pen pack,Stationery,3,150
+10343,2026-09-06,Chattogram,Pen pack,Stationery,1,150
+11027,2026-09-06,Dhaka,Desk lamp,Electronics,4,1250
+11064,2026-09-06,Chattogram,Notebook,Stationery,2,120
+10314,2026-09-07,Chattogram,Pen pack,Stationery,4,150
+10305,2026-09-07,Dhaka,Pen pack,Stationery,4,150
+10232,2026-09-07,Chattogram,Calculator,Electronics,3,700
+10429,2026-09-07,Sylhet,Earphones,Electronics,1,950
+10295,2026-09-07,Chattogram,Pen pack,Stationery,2,150
+11460,2026-09-07,Dhaka,Backpack,Bags,2,1800
+10598,2026-09-08,Dhaka,Earphones,Electronics,2,950
+10646,2026-09-08,Chattogram,Pen pack,Stationery,2,150
+11319,2026-09-09,Khulna,Water bottle,Accessories,1,450
+10125,2026-09-09,Chattogram,Desk lamp,Electronics,3,1250
+10278,2026-09-09,Dhaka,Pen pack,Stationery,4,150
+11410,2026-09-10,Chattogram,Pen pack,Stationery,1,150
+10424,2026-09-10,Khulna,Backpack,Bags,4,1800
+11221,2026-09-10,Rajshahi,Desk lamp,Electronics,3,1250
+10950,2026-09-10,Dhaka,Earphones,Electronics,1,950
+10431,2026-09-11,Chattogram,Earphones,Electronics,1,950
+11061,2026-09-11,Chattogram,Water bottle,Accessories,3,450
+10653,2026-09-11,Chattogram,Pen pack,Stationery,3,150
+10179,2026-09-11,Chattogram,Notebook,Stationery,4,120
+10514,2026-09-12,Chattogram,Earphones,Electronics,2,950
+10714,2026-09-12,Sylhet,Earphones,Electronics,3,950
+11240,2026-09-12,Chattogram,Pen pack,Stationery,1,150
+11246,2026-09-13,Dhaka,Earphones,Electronics,1,950
+10394,2026-09-13,Dhaka,Earphones,Electronics,4,950
+10774,2026-09-13,Dhaka,Desk lamp,Electronics,2,1250
+11261,2026-09-13,Chattogram,Notebook,Stationery,1,120
+10667,2026-09-14,Dhaka,Water bottle,Accessories,2,450
+10799,2026-09-14,Dhaka,Calculator,Electronics,2,700
+11380,2026-09-15,Chattogram,Earphones,Electronics,4,950
+10046,2026-09-15,Chattogram,Pen pack,Stationery,3,150
+10644,2026-09-15,Chattogram,Pen pack,Stationery,4,150
+10141,2026-09-16,Chattogram,Pen pack,Stationery,4,150
+11115,2026-09-16,Chattogram,Notebook,Stationery,4,120
+10459,2026-09-16,Sylhet,Earphones,Electronics,3,950
+10738,2026-09-17,Chattogram,Desk lamp,Electronics,2,1250
+11488,2026-09-17,Chattogram,Water bottle,Accessories,4,450
+11398,2026-09-17,Dhaka,Water bottle,Accessories,2,450
+11321,2026-09-17,Rajshahi,Pen pack,Stationery,2,150
+11372,2026-09-17,Chattogram,Water bottle,Accessories,2,450
+10289,2026-09-18,Dhaka,Pen pack,Stationery,3,150
+11411,2026-09-18,Chattogram,Desk lamp,Electronics,2,1250
+10447,2026-09-19,Chattogram,Notebook,Stationery,2,120
+11109,2026-09-19,Rajshahi,Notebook,Stationery,2,120
+10743,2026-09-19,Chattogram,Water bottle,Accessories,1,450
+10096,2026-09-19,Rajshahi,Earphones,Electronics,1,950
+10333,2026-09-19,Chattogram,Pen pack,Stationery,4,150
+10545,2026-09-19,Khulna,Pen pack,Stationery,1,150
+10116,2026-09-20,Chattogram,Notebook,Stationery,2,120
+10258,2026-09-20,Dhaka,Notebook,Stationery,2,120
+10702,2026-09-20,Chattogram,Pen pack,Stationery,3,150
+10823,2026-09-21,Dhaka,Notebook,Stationery,1,120
+10766,2026-09-21,Dhaka,Notebook,Stationery,3,120
+10462,2026-09-21,Dhaka,Pen pack,Stationery,1,150
+10769,2026-09-21,Rajshahi,Desk lamp,Electronics,4,1250
+10602,2026-09-21,Dhaka,Desk lamp,Electronics,4,1250
+10285,2026-09-22,Dhaka,Calculator,Electronics,3,700
+10642,2026-09-22,Dhaka,Pen pack,Stationery,3,150
+10397,2026-09-22,Chattogram,Desk lamp,Electronics,4,1250
+10838,2026-09-22,Dhaka,Water bottle,Accessories,4,450
+10304,2026-09-22,Dhaka,Pen pack,Stationery,1,150
+10816,2026-09-22,Dhaka,Backpack,Bags,2,1800
+11433,2026-09-22,Chattogram,Desk lamp,Electronics,2,1250
+10684,2026-09-23,Chattogram,Calculator,Electronics,4,700
+10320,2026-09-23,Chattogram,Pen pack,Stationery,1,150
+10831,2026-09-23,Khulna,Notebook,Stationery,1,120
+10390,2026-09-23,Chattogram,Backpack,Bags,2,1800
+10303,2026-09-23,Chattogram,Desk lamp,Electronics,3,1250
+11142,2026-09-23,Chattogram,Notebook,Stationery,1,120
+10388,2026-09-23,Dhaka,Pen pack,Stationery,1,150
+10262,2026-09-24,Dhaka,Notebook,Stationery,3,120
+10111,2026-09-25,Dhaka,Pen pack,Stationery,3,150
+11211,2026-09-25,Dhaka,Pen pack,Stationery,1,150
+10635,2026-09-25,Dhaka,Backpack,Bags,3,1800
+10177,2026-09-25,Chattogram,Pen pack,Stationery,3,150
+10505,2026-09-26,Dhaka,Water bottle,Accessories,2,450
+11060,2026-09-26,Chattogram,Notebook,Stationery,1,120
+10220,2026-09-26,Sylhet,Pen pack,Stationery,4,150
+10544,2026-09-26,Chattogram,Water bottle,Accessories,3,450
+10539,2026-09-26,Chattogram,Pen pack,Stationery,3,150
+11121,2026-09-27,Chattogram,Calculator,Electronics,1,700
+10337,2026-09-27,Dhaka,Calculator,Electronics,2,700
+10422,2026-09-27,Dhaka,Desk lamp,Electronics,1,1250
+10512,2026-09-27,Chattogram,Earphones,Electronics,1,950
+10534,2026-09-28,Chattogram,Calculator,Electronics,4,700
+11496,2026-09-28,Chattogram,Notebook,Stationery,3,120
+11329,2026-09-28,Khulna,Notebook,Stationery,3,120
+10579,2026-09-28,Sylhet,Pen pack,Stationery,1,150
+11267,2026-09-29,Dhaka,Backpack,Bags,4,1800
+10003,2026-09-29,Sylhet,Notebook,Stationery,2,120
+10299,2026-09-30,Dhaka,Earphones,Electronics,4,950
+10279,2026-09-30,Dhaka,Notebook,Stationery,3,120
+11067,2026-10-01,Dhaka,Earphones,Electronics,1,950
+11104,2026-10-01,Dhaka,Calculator,Electronics,1,700
+10747,2026-10-02,Sylhet,Calculator,Electronics,2,700
+11474,2026-10-02,Chattogram,Backpack,Bags,3,1800
+10805,2026-10-03,Dhaka,Pen pack,Stationery,4,150
+10468,2026-10-03,Rajshahi,Notebook,Stationery,4,120
+11172,2026-10-04,Khulna,Pen pack,Stationery,3,150
+11126,2026-10-04,Dhaka,Backpack,Bags,2,1800
+10616,2026-10-04,Sylhet,Water bottle,Accessories,3,450
+10913,2026-10-04,Khulna,Earphones,Electronics,3,950
+10368,2026-10-06,Sylhet,Earphones,Electronics,1,950
+10566,2026-10-06,Dhaka,Backpack,Bags,1,1800
+11308,2026-10-06,Sylhet,Notebook,Stationery,4,120
+11366,2026-10-06,Rajshahi,Water bottle,Accessories,1,450
+10123,2026-10-07,Dhaka,Earphones,Electronics,2,950
+10018,2026-10-07,Rajshahi,Earphones,Electronics,1,950
+10218,2026-10-08,Khulna,Pen pack,Stationery,4,150
+10896,2026-10-08,Chattogram,Pen pack,Stationery,4,150
+11298,2026-10-08,Dhaka,Pen pack,Stationery,1,150
+10009,2026-10-08,Sylhet,Desk lamp,Electronics,1,1250
+11480,2026-10-09,Dhaka,Water bottle,Accessories,1,450
+11436,2026-10-09,Chattogram,Earphones,Electronics,1,950
+10293,2026-10-09,Sylhet,Calculator,Electronics,2,700
+11391,2026-10-09,Chattogram,Pen pack,Stationery,3,150
+10619,2026-10-09,Dhaka,Desk lamp,Electronics,2,1250
+10215,2026-10-09,Sylhet,Backpack,Bags,2,1800
+11186,2026-10-10,Sylhet,Calculator,Electronics,2,700
+10410,2026-10-10,Rajshahi,Water bottle,Accessories,1,450
+11010,2026-10-10,Dhaka,Calculator,Electronics,3,700
+10207,2026-10-10,Rajshahi,Earphones,Electronics,1,950
+10182,2026-10-10,Dhaka,Desk lamp,Electronics,4,1250
+11403,2026-10-10,Chattogram,Desk lamp,Electronics,2,1250
+10826,2026-10-11,Dhaka,Water bottle,Accessories,1,450
+10408,2026-10-11,Rajshahi,Desk lamp,Electronics,4,1250
+10230,2026-10-11,Dhaka,Backpack,Bags,1,1800
+10978,2026-10-11,Sylhet,Pen pack,Stationery,3,150
+10676,2026-10-11,Dhaka,Notebook,Stationery,2,120
+11049,2026-10-11,Dhaka,Notebook,Stationery,4,120
+10704,2026-10-11,Khulna,Notebook,Stationery,3,120
+10997,2026-10-12,Dhaka,Pen pack,Stationery,4,150
+10152,2026-10-12,Sylhet,Desk lamp,Electronics,2,1250
+10745,2026-10-13,Dhaka,Desk lamp,Electronics,3,1250
+10450,2026-10-13,Chattogram,Water bottle,Accessories,3,450
+11309,2026-10-13,Dhaka,Backpack,Bags,1,1800
+10985,2026-10-13,Chattogram,Calculator,Electronics,4,700
+10201,2026-10-14,Khulna,Notebook,Stationery,2,120
+11048,2026-10-14,Dhaka,Notebook,Stationery,2,120
+10117,2026-10-14,Khulna,Earphones,Electronics,2,950
+10803,2026-10-15,Sylhet,Desk lamp,Electronics,2,1250
+10912,2026-10-15,Chattogram,Pen pack,Stationery,3,150
+10687,2026-10-15,Dhaka,Earphones,Electronics,4,950
+10120,2026-10-16,Dhaka,Desk lamp,Electronics,4,1250
+11161,2026-10-16,Chattogram,Pen pack,Stationery,4,150
+10178,2026-10-16,Chattogram,Pen pack,Stationery,3,150
+10057,2026-10-16,Chattogram,Earphones,Electronics,4,950
+10627,2026-10-16,Dhaka,Notebook,Stationery,4,120
+10711,2026-10-17,Rajshahi,Pen pack,Stationery,4,150
+10722,2026-10-17,Dhaka,Pen pack,Stationery,4,150
+11404,2026-10-17,Chattogram,Pen pack,Stationery,3,150
+10453,2026-10-17,Dhaka,Desk lamp,Electronics,4,1250
+10904,2026-10-17,Dhaka,Calculator,Electronics,4,700
+10953,2026-10-17,Rajshahi,Water bottle,Accessories,4,450
+10571,2026-10-17,Khulna,Desk lamp,Electronics,1,1250
+11139,2026-10-17,Sylhet,Pen pack,Stationery,1,150
+10515,2026-10-17,Rajshahi,Notebook,Stationery,2,120
+10008,2026-10-18,Dhaka,Calculator,Electronics,2,700
+11375,2026-10-18,Khulna,Water bottle,Accessories,1,450
+10229,2026-10-19,Dhaka,Pen pack,Stationery,1,150
+11371,2026-10-19,Dhaka,Notebook,Stationery,2,120
+11093,2026-10-19,Sylhet,Pen pack,Stationery,4,150
+11409,2026-10-19,Dhaka,Water bottle,Accessories,3,450
+10280,2026-10-20,Dhaka,Earphones,Electronics,4,950
+10324,2026-10-20,Chattogram,Earphones,Electronics,3,950
+10503,2026-10-21,Rajshahi,Calculator,Electronics,2,700
+10502,2026-10-21,Rajshahi,Backpack,Bags,2,1800
+10465,2026-10-21,Sylhet,Notebook,Stationery,3,120
+11166,2026-10-22,Dhaka,Notebook,Stationery,3,120
+10249,2026-10-22,Sylhet,Notebook,Stationery,2,120
+10389,2026-10-22,Chattogram,Desk lamp,Electronics,3,1250
+10039,2026-10-22,Khulna,Water bottle,Accessories,1,450
+11413,2026-10-22,Dhaka,Notebook,Stationery,3,120
+10586,2026-10-22,Chattogram,Calculator,Electronics,3,700
+10316,2026-10-22,Dhaka,Calculator,Electronics,4,700
+10270,2026-10-23,Dhaka,Earphones,Electronics,2,950
+10948,2026-10-24,Dhaka,Desk lamp,Electronics,4,1250
+10417,2026-10-24,Khulna,Desk lamp,Electronics,4,1250
+11285,2026-10-25,Khulna,Desk lamp,Electronics,1,1250
+10163,2026-10-26,Chattogram,Earphones,Electronics,3,950
+11406,2026-10-26,Sylhet,Desk lamp,Electronics,4,1250
+11218,2026-10-27,Dhaka,Water bottle,Accessories,2,450
+10298,2026-10-27,Khulna,Calculator,Electronics,2,700
+10467,2026-10-28,Chattogram,Pen pack,Stationery,2,150
+10076,2026-10-28,Dhaka,Notebook,Stationery,1,120
+10310,2026-10-28,Dhaka,Earphones,Electronics,1,950
+11168,2026-10-29,Khulna,Earphones,Electronics,2,950
+11286,2026-10-29,Dhaka,Water bottle,Accessories,4,450
+10044,2026-10-29,Khulna,Notebook,Stationery,2,120
+10632,2026-10-29,Khulna,Notebook,Stationery,1,120
+10727,2026-10-30,Chattogram,Notebook,Stationery,2,120
+10392,2026-10-30,Khulna,Pen pack,Stationery,2,150
+10601,2026-10-31,Dhaka,Desk lamp,Electronics,3,1250
+11423,2026-10-31,Chattogram,Calculator,Electronics,4,700
+10917,2026-10-31,Chattogram,Pen pack,Stationery,4,150
+10209,2026-11-01,Rajshahi,Notebook,Stationery,3,120
+11449,2026-11-01,Dhaka,Notebook,Stationery,3,120
+11489,2026-11-01,Khulna,Pen pack,Stationery,3,150
+10613,2026-11-01,Rajshahi,Earphones,Electronics,1,950
+11116,2026-11-02,Chattogram,Earphones,Electronics,1,950
+10976,2026-11-03,Dhaka,Notebook,Stationery,3,120
+10656,2026-11-03,Chattogram,Calculator,Electronics,3,700
+10473,2026-11-04,Dhaka,Earphones,Electronics,1,950
+10640,2026-11-04,Chattogram,Backpack,Bags,3,1800
+10357,2026-11-04,Chattogram,Water bottle,Accessories,1,450
+11217,2026-11-05,Dhaka,Earphones,Electronics,4,950
+10217,2026-11-05,Rajshahi,Backpack,Bags,2,1800
+11055,2026-11-05,Chattogram,Calculator,Electronics,4,700
+10920,2026-11-06,Dhaka,Calculator,Electronics,1,700
+10233,2026-11-06,Dhaka,Earphones,Electronics,1,950
+10680,2026-11-06,Khulna,Calculator,Electronics,4,700
+10679,2026-11-06,Sylhet,Desk lamp,Electronics,1,1250
+10497,2026-11-06,Dhaka,Notebook,Stationery,3,120
+11434,2026-11-06,Sylhet,Water bottle,Accessories,3,450
+10929,2026-11-07,Chattogram,Pen pack,Stationery,2,150
+11127,2026-11-07,Khulna,Earphones,Electronics,4,950
+11001,2026-11-07,Khulna,Water bottle,Accessories,3,450
+11300,2026-11-08,Chattogram,Earphones,Electronics,4,950
+11378,2026-11-08,Dhaka,Pen pack,Stationery,4,150
+11101,2026-11-08,Chattogram,Water bottle,Accessories,2,450
+10749,2026-11-08,Sylhet,Water bottle,Accessories,2,450
+10050,2026-11-08,Sylhet,Notebook,Stationery,4,120
+10105,2026-11-09,Dhaka,Pen pack,Stationery,4,150
+10006,2026-11-09,Chattogram,Pen pack,Stationery,3,150
+10369,2026-11-09,Rajshahi,Water bottle,Accessories,2,450
+10073,2026-11-09,Khulna,Desk lamp,Electronics,3,1250
+11123,2026-11-09,Chattogram,Notebook,Stationery,4,120
+11072,2026-11-09,Rajshahi,Earphones,Electronics,4,950
+11175,2026-11-10,Chattogram,Backpack,Bags,1,1800
+10092,2026-11-10,Khulna,Desk lamp,Electronics,4,1250
+11032,2026-11-11,Dhaka,Water bottle,Accessories,4,450
+10444,2026-11-11,Khulna,Backpack,Bags,2,1800
+10183,2026-11-11,Chattogram,Water bottle,Accessories,1,450
+10144,2026-11-11,Dhaka,Water bottle,Accessories,4,450
+11002,2026-11-11,Chattogram,Water bottle,Accessories,3,450
+10387,2026-11-12,Rajshahi,Pen pack,Stationery,3,150
+11147,2026-11-12,Sylhet,Pen pack,Stationery,3,150
+10042,2026-11-12,Khulna,Notebook,Stationery,1,120
+10274,2026-11-13,Chattogram,Water bottle,Accessories,3,450
+10085,2026-11-13,Dhaka,Pen pack,Stationery,4,150
+10221,2026-11-13,Khulna,Pen pack,Stationery,4,150
+10493,2026-11-14,Rajshahi,Water bottle,Accessories,3,450
+10582,2026-11-14,Chattogram,Backpack,Bags,3,1800
+11178,2026-11-14,Chattogram,Calculator,Electronics,1,700
+10674,2026-11-14,Dhaka,Backpack,Bags,4,1800
+11158,2026-11-14,Khulna,Pen pack,Stationery,4,150
+10347,2026-11-15,Rajshahi,Earphones,Electronics,1,950
+11327,2026-11-15,Khulna,Pen pack,Stationery,3,150
+11125,2026-11-15,Dhaka,Backpack,Bags,4,1800
+10771,2026-11-15,Chattogram,Calculator,Electronics,4,700
+10996,2026-11-16,Chattogram,Notebook,Stationery,1,120
+11237,2026-11-16,Dhaka,Calculator,Electronics,4,700
+10908,2026-11-16,Dhaka,Calculator,Electronics,2,700
+10490,2026-11-16,Dhaka,Calculator,Electronics,4,700
+10574,2026-11-17,Rajshahi,Pen pack,Stationery,2,150
+11205,2026-11-17,Khulna,Desk lamp,Electronics,4,1250
+10234,2026-11-17,Chattogram,Pen pack,Stationery,1,150
+11356,2026-11-17,Rajshahi,Notebook,Stationery,2,120
+11351,2026-11-17,Dhaka,Notebook,Stationery,1,120
+10806,2026-11-17,Chattogram,Water bottle,Accessories,3,450
+11106,2026-11-18,Chattogram,Earphones,Electronics,3,950
+11029,2026-11-18,Rajshahi,Notebook,Stationery,2,120
+10611,2026-11-19,Dhaka,Notebook,Stationery,1,120
+10930,2026-11-19,Dhaka,Backpack,Bags,2,1800
+10881,2026-11-19,Chattogram,Desk lamp,Electronics,1,1250
+11251,2026-11-19,Rajshahi,Calculator,Electronics,1,700
+10290,2026-11-19,Sylhet,Calculator,Electronics,2,700
+10140,2026-11-19,Dhaka,Notebook,Stationery,3,120
+10002,2026-11-19,Khulna,Desk lamp,Electronics,3,1250
+11204,2026-11-20,Dhaka,Water bottle,Accessories,4,450
+11289,2026-11-21,Rajshahi,Backpack,Bags,1,1800
+10892,2026-11-21,Chattogram,Water bottle,Accessories,3,450
+10787,2026-11-22,Sylhet,Earphones,Electronics,2,950
+11025,2026-11-22,Dhaka,Calculator,Electronics,2,700
+10078,2026-11-22,Chattogram,Backpack,Bags,2,1800
+10267,2026-11-23,Khulna,Desk lamp,Electronics,2,1250
+10972,2026-11-23,Chattogram,Notebook,Stationery,2,120
+10728,2026-11-24,Rajshahi,Water bottle,Accessories,1,450
+10112,2026-11-24,Dhaka,Pen pack,Stationery,3,150
+11230,2026-11-25,Chattogram,Water bottle,Accessories,3,450
+11193,2026-11-26,Dhaka,Notebook,Stationery,1,120
+10181,2026-11-26,Dhaka,Earphones,Electronics,1,950
+10335,2026-11-26,Rajshahi,Desk lamp,Electronics,1,1250
+10162,2026-11-26,Chattogram,Pen pack,Stationery,3,150
+10380,2026-11-26,Khulna,Notebook,Stationery,4,120
+10587,2026-11-26,Chattogram,Calculator,Electronics,2,700
+11185,2026-11-26,Chattogram,Calculator,Electronics,2,700
+10348,2026-11-27,Khulna,Earphones,Electronics,1,950
+10185,2026-11-27,Chattogram,Notebook,Stationery,4,120
+10028,2026-11-27,Dhaka,Earphones,Electronics,2,950
+11234,2026-11-27,Khulna,Calculator,Electronics,1,700
+11214,2026-11-27,Chattogram,Water bottle,Accessories,4,450
+10793,2026-11-28,Chattogram,Notebook,Stationery,3,120
+11076,2026-11-28,Chattogram,Water bottle,Accessories,1,450
+10399,2026-11-28,Dhaka,Calculator,Electronics,2,700
+10317,2026-11-28,Chattogram,Pen pack,Stationery,2,150
+10772,2026-11-28,Dhaka,Notebook,Stationery,2,120
+10668,2026-11-29,Dhaka,Desk lamp,Electronics,4,1250
+10733,2026-11-29,Chattogram,Pen pack,Stationery,4,150
+10325,2026-11-29,Dhaka,Earphones,Electronics,4,950
+11011,2026-11-29,Sylhet,Earphones,Electronics,2,950
+10146,2026-11-29,Khulna,Water bottle,Accessories,3,450
+11326,2026-11-29,Dhaka,Pen pack,Stationery,1,150
+10573,2026-11-30,Dhaka,Pen pack,Stationery,3,150
+10723,2026-11-30,Dhaka,Notebook,Stationery,4,120
+11457,2026-11-30,Khulna,Calculator,Electronics,4,700
+10541,2026-11-30,Dhaka,Notebook,Stationery,2,120
+11198,2026-12-01,Dhaka,Notebook,Stationery,4,120
+10874,2026-12-01,Sylhet,Desk lamp,Electronics,1,1250
+11385,2026-12-01,Khulna,Earphones,Electronics,1,950
+10983,2026-12-01,Dhaka,Notebook,Stationery,2,120
+10082,2026-12-02,Dhaka,Desk lamp,Electronics,4,1250
+10609,2026-12-02,Rajshahi,Water bottle,Accessories,2,450
+10435,2026-12-03,Sylhet,Water bottle,Accessories,3,450
+11135,2026-12-03,Dhaka,Water bottle,Accessories,3,450
+10114,2026-12-04,Dhaka,Water bottle,Accessories,3,450
+11206,2026-12-05,Chattogram,Notebook,Stationery,2,120
+11094,2026-12-05,Chattogram,Water bottle,Accessories,1,450
+10779,2026-12-05,Khulna,Desk lamp,Electronics,4,1250
+10402,2026-12-05,Chattogram,Desk lamp,Electronics,2,1250
+11080,2026-12-05,Dhaka,Backpack,Bags,4,1800
+10933,2026-12-06,Chattogram,Notebook,Stationery,1,120
+10623,2026-12-06,Chattogram,Water bottle,Accessories,4,450
+10791,2026-12-06,Chattogram,Earphones,Electronics,2,950
+10297,2026-12-06,Chattogram,Notebook,Stationery,4,120
+11255,2026-12-06,Dhaka,Notebook,Stationery,2,120
+10199,2026-12-06,Khulna,Notebook,Stationery,2,120
+11260,2026-12-06,Chattogram,Water bottle,Accessories,3,450
+10813,2026-12-07,Khulna,Pen pack,Stationery,1,150
+11446,2026-12-07,Dhaka,Pen pack,Stationery,1,150
+10374,2026-12-07,Dhaka,Pen pack,Stationery,2,150
+11465,2026-12-08,Chattogram,Backpack,Bags,2,1800
+10810,2026-12-08,Chattogram,Desk lamp,Electronics,2,1250
+10240,2026-12-09,Sylhet,Notebook,Stationery,3,120
+10811,2026-12-09,Dhaka,Notebook,Stationery,4,120
+10077,2026-12-09,Dhaka,Pen pack,Stationery,2,150
+11405,2026-12-09,Dhaka,Pen pack,Stationery,1,150
+10131,2026-12-10,Chattogram,Pen pack,Stationery,1,150
+11081,2026-12-10,Chattogram,Backpack,Bags,1,1800
+11227,2026-12-10,Khulna,Earphones,Electronics,4,950
+10489,2026-12-10,Chattogram,Pen pack,Stationery,4,150
+10944,2026-12-10,Chattogram,Water bottle,Accessories,4,450
+10859,2026-12-11,Chattogram,Notebook,Stationery,3,120
+10150,2026-12-11,Dhaka,Desk lamp,Electronics,2,1250
+11154,2026-12-11,Chattogram,Desk lamp,Electronics,2,1250
+11431,2026-12-11,Khulna,Notebook,Stationery,4,120
+10943,2026-12-11,Chattogram,Earphones,Electronics,4,950
+10413,2026-12-11,Sylhet,Water bottle,Accessories,2,450
+10593,2026-12-12,Khulna,Water bottle,Accessories,1,450
+10581,2026-12-12,Chattogram,Notebook,Stationery,3,120
+10903,2026-12-12,Dhaka,Water bottle,Accessories,2,450
+10697,2026-12-12,Rajshahi,Desk lamp,Electronics,2,1250
+10135,2026-12-12,Dhaka,Desk lamp,Electronics,3,1250
+10426,2026-12-14,Rajshahi,Notebook,Stationery,2,120
+11039,2026-12-14,Chattogram,Desk lamp,Electronics,3,1250
+11099,2026-12-15,Chattogram,Notebook,Stationery,1,120
+11487,2026-12-15,Dhaka,Pen pack,Stationery,3,150
+11294,2026-12-15,Chattogram,Earphones,Electronics,3,950
+10973,2026-12-15,Dhaka,Earphones,Electronics,4,950
+10880,2026-12-15,Dhaka,Earphones,Electronics,4,950
+10208,2026-12-15,Khulna,Pen pack,Stationery,4,150
+10170,2026-12-15,Khulna,Pen pack,Stationery,4,150
+10994,2026-12-16,Dhaka,Pen pack,Stationery,4,150
+10528,2026-12-16,Dhaka,Notebook,Stationery,1,120
+10650,2026-12-16,Khulna,Calculator,Electronics,4,700
+11163,2026-12-16,Dhaka,Notebook,Stationery,2,120
+10557,2026-12-16,Dhaka,Pen pack,Stationery,3,150
+11210,2026-12-16,Chattogram,Water bottle,Accessories,1,450
+11448,2026-12-17,Rajshahi,Water bottle,Accessories,3,450
+11296,2026-12-17,Sylhet,Notebook,Stationery,3,120
+11174,2026-12-17,Dhaka,Calculator,Electronics,4,700
+10406,2026-12-17,Sylhet,Notebook,Stationery,4,120
+10101,2026-12-18,Chattogram,Desk lamp,Electronics,2,1250
+11215,2026-12-18,Dhaka,Pen pack,Stationery,4,150
+10690,2026-12-18,Rajshahi,Earphones,Electronics,2,950
+10069,2026-12-18,Sylhet,Backpack,Bags,3,1800
+10851,2026-12-19,Chattogram,Calculator,Electronics,2,700
+10999,2026-12-19,Dhaka,Water bottle,Accessories,2,450
+10376,2026-12-19,Khulna,Earphones,Electronics,2,950
+11265,2026-12-20,Dhaka,Pen pack,Stationery,2,150
+10784,2026-12-20,Rajshahi,Notebook,Stationery,2,120
+10156,2026-12-20,Chattogram,Pen pack,Stationery,2,150
+10958,2026-12-21,Dhaka,Earphones,Electronics,1,950
+10918,2026-12-22,Dhaka,Notebook,Stationery,2,120
+10373,2026-12-23,Sylhet,Calculator,Electronics,1,700
+10137,2026-12-23,Dhaka,Water bottle,Accessories,1,450
+10059,2026-12-23,Rajshahi,Pen pack,Stationery,1,150
+10742,2026-12-24,Sylhet,Notebook,Stationery,2,120
+10995,2026-12-24,Sylhet,Backpack,Bags,4,1800
+11379,2026-12-25,Rajshahi,Pen pack,Stationery,1,150
+11119,2026-12-25,Chattogram,Calculator,Electronics,2,700
+11426,2026-12-25,Chattogram,Water bottle,Accessories,3,450
+11364,2026-12-26,Chattogram,Pen pack,Stationery,2,150
+10328,2026-12-26,Chattogram,Calculator,Electronics,3,700
+10020,2026-12-27,Sylhet,Notebook,Stationery,2,120
+11190,2026-12-27,Dhaka,Backpack,Bags,4,1800
+11479,2026-12-27,Dhaka,Notebook,Stationery,4,120
+11272,2026-12-27,Chattogram,Water bottle,Accessories,3,450
+10588,2026-12-27,Dhaka,Pen pack,Stationery,2,150
+11443,2026-12-27,Chattogram,Notebook,Stationery,2,120
+11376,2026-12-28,Chattogram,Water bottle,Accessories,2,450
+11063,2026-12-28,Dhaka,Earphones,Electronics,4,950
+10858,2026-12-28,Dhaka,Earphones,Electronics,4,950
+10855,2026-12-28,Chattogram,Pen pack,Stationery,3,150
+11036,2026-12-28,Chattogram,Earphones,Electronics,3,950
+10937,2026-12-28,Chattogram,Pen pack,Stationery,3,150
+10807,2026-12-28,Chattogram,Notebook,Stationery,4,120
+11459,2026-12-28,Rajshahi,Calculator,Electronics,1,700
+10321,2026-12-29,Dhaka,Earphones,Electronics,2,950
+11083,2026-12-29,Chattogram,Calculator,Electronics,3,700
+10017,2026-12-30,Dhaka,Water bottle,Accessories,4,450
+10296,2026-12-30,Dhaka,Earphones,Electronics,1,950
+10801,2026-12-30,Dhaka,Calculator,Electronics,4,700
+10346,2026-12-30,Dhaka,Pen pack,Stationery,2,150
+11224,2026-12-30,Chattogram,Earphones,Electronics,2,950
+11229,2026-12-31,Dhaka,Backpack,Bags,1,1800
+10484,2026-12-31,Dhaka,Pen pack,Stationery,4,150
