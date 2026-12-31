@@ -1,0 +1,8 @@
+url,source,medium,campaign,content,term
+https://example.com/,instagram,social,New Year Sale,bio_link,
+https://example.com/pricing,instagram,social,New Year Sale,story_swipe,
+https://example.com/pricing,facebook,paid_social,New Year Sale,carousel_ad,
+https://example.com/blog/clean-data?ref=home,linkedin,social,Data Tips Series,post_1,
+https://example.com/,newsletter,email,January Update,top_button,
+https://example.com/,newsletter,email,January Update,footer_link,
+https://example.com/services,google,cpc,Freelance Leads,ad_a,data analyst freelancer
